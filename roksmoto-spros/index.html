@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>РоксМОТО – спрос на ремонт техники в Красноярске</title>
+<meta name="description" content="Сколько ищут ремонт и обслуживание снегоходов, квадроциклов, мотоциклов и гидроциклов в Красноярске: по услугам и месяцам.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+:root{
+  --bg:#eceef2;--card:#fff;--ink:#1e1e1e;--mute:rgba(40,40,40,.62);--line:rgba(40,40,40,.12);
+  --or:#f01b1b;--or-soft:#ffecec;--dark:#2a2c30;--ok:#2f7d4f;
+  --r:16px;--w:1340px;
+}
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#121315;--card:#1d1f23;--ink:#f1f1ef;--mute:rgba(235,235,232,.62);--line:rgba(255,255,255,.1);
+  --or-soft:#3a1d1d;--dark:#25272c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 50px}}
+h1,h2,h3{font-weight:400;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(32px,4.2vw,49px);max-width:900px;text-wrap:balance}
+h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.2}
+.tag{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:30px;font-size:14px;color:var(--mute);margin-bottom:18px}
+.lead{color:var(--mute);font-size:clamp(16px,1.5vw,18px);max-width:780px;margin-top:16px}
+.section{padding-top:clamp(70px,9vw,110px)}
+.head{margin-bottom:32px}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,34px)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:#fff;border:0;border-radius:8px;padding:19px 28px;font:500 15px/1 'Inter',sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(240,27,27,.35)}
+.btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3)}
+.btn.white{background:#fff;color:#282828}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.num{color:var(--or);font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;line-height:1;font-weight:400}
+.mute{color:var(--mute)}
+small,.note{font-size:13px;color:var(--mute)}
+.note{margin-top:16px;max-width:900px}
+
+/* шапка */
+.top{position:fixed;left:0;right:0;top:14px;z-index:50}
+.top .bar{max-width:var(--w);margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;
+  background:rgba(30,30,30,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:10px;width:calc(100% - 28px)}
+.top .logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+.top .logo img{height:18px;width:auto}
+.top .logo span{opacity:.55}
+.nav{display:none;gap:22px}
+.nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:14px;transition:color .3s}
+.nav a:hover{color:var(--or)}
+@media(min-width:1080px){.nav{display:flex}}
+.tema{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:17px;flex-shrink:0}
+
+/* первый экран */
+.hero{position:relative;overflow:hidden;color:#fff;background:#0d0d0d}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 22% 45%,rgba(0,0,0,.88) 0%,rgba(0,0,0,.35) 62%,rgba(0,0,0,.2) 100%),linear-gradient(0deg,rgba(0,0,0,.7),transparent 45%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:28px}
+.hero .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:18px}
+.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:880px;text-wrap:balance}
+.hero h1 b{font-weight:400;color:var(--or)}
+.hero p.sub{font-size:clamp(16px,1.5vw,19px);color:rgba(255,255,255,.78);max-width:640px;margin:22px 0 30px}
+.golos{margin-top:34px;max-width:560px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;backdrop-filter:blur(6px)}
+.golos div{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:8px}
+.golos audio{width:100%;height:40px}
+.feat{display:grid;grid-template-columns:1fr;gap:12px;margin-top:56px}
+@media(min-width:800px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px 24px;backdrop-filter:blur(4px)}
+.feat i{display:block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-bottom:34px}
+.feat b{display:block;font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.03em}
+.feat span{font-size:14px;color:rgba(255,255,255,.6)}
+
+/* главное */
+.ab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1fr}}
+.ab .card h3{margin:6px 0 12px}
+.ab .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or)}
+.ab ul{list-style:none;display:grid;gap:9px;margin-top:6px}
+.ab li{padding-left:22px;position:relative;color:var(--mute)}
+.ab li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--or)}
+.ab .dark{background:var(--dark);color:#fff}
+.ab .dark li{color:rgba(255,255,255,.72)}
+.ab .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:6px 0 10px}
+
+/* спрос */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.stats{grid-template-columns:repeat(6,1fr)}}
+.stat{background:var(--card);border-radius:var(--r);padding:24px}
+.stat .city{font-size:15px;margin-bottom:22px}
+.stat .num{font-size:clamp(30px,3vw,40px)}
+.stat small{display:block;margin-top:6px}
+.stat .lid{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.stat .lid b{color:var(--ink);font-weight:500}
+.tw{overflow-x:auto;margin-top:12px;border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.vyvod{margin-top:12px;background:var(--or-soft);border-radius:var(--r);padding:22px 26px;font-size:17px}
+
+/* как устроено */
+.split{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.split .photo{border-radius:var(--r);overflow:hidden;min-height:300px;background:#111}
+.split .photo img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:var(--bg);border-radius:6px;padding:9px 14px;font-size:14px}
+.domains{display:grid;gap:8px;margin-top:20px;font-size:15px}
+.domains div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.domains div:last-child{border-bottom:0}
+.domains code{font:500 14px/1.4 ui-monospace,Menlo,monospace;color:var(--or)}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#111}
+.shot img{width:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.duo{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+
+/* бренды */
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media(min-width:700px){.brands{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:1100px){.brands{grid-template-columns:repeat(9,1fr)}}
+.brands div{background:var(--card);border-radius:10px;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.brands img{height:34px;width:auto;object-fit:contain;opacity:.85}
+html[data-theme=dark] .brands img{filter:invert(1) brightness(1.4);opacity:.75}
+.brands .more{justify-content:center;color:var(--or);font-size:14px;text-align:center}
+
+/* нейросети */
+.ai{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.ai{grid-template-columns:1fr 1fr}}
+.ai .top1{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:14px 0 4px}
+.ai .top1 .num{font-size:clamp(44px,5vw,64px)}
+.ai .badge{display:inline-block;background:var(--or-soft);color:var(--or);border-radius:30px;padding:6px 14px;font-size:13px;font-weight:500;margin-bottom:6px}
+.bars{display:grid;gap:10px;margin-top:22px}
+.bars .cap2{font-size:13px;color:var(--mute);margin-bottom:2px}
+.bars .row{display:grid;grid-template-columns:132px 1fr 52px;align-items:center;gap:12px;font-size:14px}
+.bars .row span:first-child{color:var(--mute)}
+.bars .row.we span:first-child{color:var(--ink);font-weight:500}
+.bars .row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.bars .track{border-left:1px solid var(--line);height:16px}
+.bars .bar{height:100%;border-radius:0 4px 4px 0;background:#8a909c;min-width:2px}
+html[data-theme=dark] .bars .bar{background:#6a707b}
+.bars .row.we .bar,html[data-theme=dark] .bars .row.we .bar{background:var(--or)}
+.bars .row:hover .bar{filter:brightness(1.08)}
+.ns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ns span{background:var(--bg);border-radius:6px;padding:8px 12px;font-size:14px}
+.ns b{font-weight:500}
+.aeo{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+@media(min-width:900px){.aeo{grid-template-columns:1fr 1fr 1fr}}
+.aeo p{color:var(--mute);font-size:15px;margin-top:8px}
+.aeo .dark{background:var(--dark);color:#fff}
+.aeo .dark p{color:rgba(255,255,255,.72)}
+@media(max-width:600px){.bars .row{grid-template-columns:104px 1fr 48px;gap:8px;font-size:13px}}
+
+/* план */
+.q{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.q{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.q{grid-template-columns:repeat(4,1fr)}}
+.q .card{display:flex;flex-direction:column}
+.q .qn{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:26px}
+.q h3{margin-bottom:14px}
+.q ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.q li{padding-left:18px;position:relative}
+.q li:before{content:"";position:absolute;left:0;top:.66em;width:8px;height:2px;background:var(--or)}
+.q .itog{margin-top:auto;padding-top:18px;font-size:14px}
+.q .itog b{font-weight:500;color:var(--ink)}
+.skvoz{margin-top:12px;background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(22px,2.6vw,34px);display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.skvoz{grid-template-columns:1.1fr 1fr 1fr}}
+.skvoz p{color:rgba(255,255,255,.7);font-size:15px;margin-top:8px}
+.skvoz h3{color:#fff}
+.cikl{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.cikl{grid-template-columns:repeat(4,1fr)}}
+.cikl .card{position:relative}
+.cikl .st{width:34px;height:34px;border-radius:50%;background:var(--or-soft);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:500;margin-bottom:18px}
+.cikl p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кабинет */
+.kab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.kab{grid-template-columns:.85fr 1.15fr}}
+.kab .list{display:grid;gap:12px}
+.kab .list .card p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кейсы */
+.keys{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.keys{grid-template-columns:1fr 1fr}}
+.keys .nums{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;margin:20px 0 22px}
+.keys .nums small{display:block;margin-top:6px}
+
+/* входит */
+.vh{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.vh{grid-template-columns:1fr 1fr}}
+.vh ul{list-style:none;display:grid;gap:11px;margin-top:16px}
+.vh li{padding-left:30px;position:relative}
+.vh li:before{position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.vh .da li:before{content:"✓";background:var(--or-soft);color:var(--or)}
+.vh .net li:before{content:"+";background:var(--bg);color:var(--mute)}
+.vh .net li{color:var(--mute)}
+
+/* цена */
+.cena{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.cena{grid-template-columns:1fr 1fr}}
+.cena .big{background:var(--dark);color:#fff}
+.cena .big .num{font-size:clamp(46px,6vw,76px)}
+.cena .big p{color:rgba(255,255,255,.72);margin-top:14px}
+.cena .big .min{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.cena .big .min b{font-weight:400;font-size:28px;letter-spacing:-.03em}
+.cena table{min-width:0}
+.cena td:last-child,.cena th:last-child{text-align:right}
+.cena tr.sum td{font-weight:500;font-size:17px}
+
+/* призыв */
+.cta{margin-top:12px;background:var(--or);color:#fff;border-radius:var(--r);padding:clamp(26px,3vw,42px);display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:1000px){.cta{grid-template-columns:1.2fr 1fr;align-items:center}}
+.cta h2{color:#fff}
+.cta ol{list-style:none;counter-reset:s;display:grid;gap:10px}
+.cta li{counter-increment:s;padding-left:38px;position:relative;font-size:16px}
+.cta li:before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--or);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.cta .btns{margin-top:22px}
+footer{margin:12px auto 30px}
+footer .card{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:13px;color:var(--mute)}
+footer img{height:16px;width:auto}
+html[data-theme=light] footer .lw,html:not([data-theme=dark]) footer .lw{display:none}
+html[data-theme=dark] footer .ld{display:none}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;max-width:96vw;border-radius:8px}
+#lb button{position:absolute;top:12px;right:18px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:600px){.hero .wrap{padding-top:120px}.top .logo span{display:none}}
+
+.top .logo b{font-weight:600;letter-spacing:.02em;font-size:15px}.top .logo b i{font-style:normal;color:var(--or)}
+.sez{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,30px);margin-top:12px}
+.sez .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:240px;margin-top:18px}
+.sez .col{display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.sez .col .seg{width:100%}
+.sez .col .seg:first-child{border-radius:0 0 3px 3px}
+.sez .col .seg:last-child{border-radius:4px 4px 0 0}
+.sez .col b{position:absolute;top:-22px;left:0;right:0;text-align:center;font-weight:500;font-size:12px;font-variant-numeric:tabular-nums}
+.sez .lab{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:8px;font-size:12px;color:var(--mute);text-align:center}
+.sez .leg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute)}
+.sez .leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.c-sneg{background:#f01b1b}.c-moto{background:#2a2c30}.c-kvad{background:#9aa0aa}.c-gidro{background:#5aa9e6}.c-serv{background:#f3a3a3}.c-cel{background:#9aa0aa}.c-max{background:#f01b1b}
+html[data-theme=dark] .c-moto{background:#d9d9d6}
+.sez .col.wide{flex-direction:row;align-items:flex-end;gap:2px}
+.sez .col.wide .seg{border-radius:3px 3px 0 0}
+.karta{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.karta{grid-template-columns:1fr 1fr}}
+.karta .card h3{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.karta .card h3 small{font-size:14px;letter-spacing:0}
+.pg{display:grid;grid-template-columns:1fr auto;gap:4px 14px;margin-top:16px;font-size:14px}
+.pg div{padding:8px 0;border-bottom:1px solid var(--line)}
+.pg code{font:500 12.5px/1.3 ui-monospace,Menlo,monospace;color:var(--mute);display:block;margin-top:2px}
+.pg .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.pg .nw{display:inline-block;font-size:11px;padding:1px 7px;border-radius:20px;background:var(--or-soft);color:var(--or);margin-left:6px;vertical-align:1px}
+.pg .ok{display:inline-block;font-size:11px;padding:1px 7px;border-radius:20px;background:var(--bg);color:var(--mute);margin-left:6px;vertical-align:1px}
+.pos{font-variant-numeric:tabular-nums;font-weight:500}
+.pos.top{color:#2f9d5f}.pos.mid{color:var(--ink)}.pos.no{color:var(--mute);font-weight:400}
+.formula{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+@media(min-width:900px){.formula{grid-template-columns:repeat(4,1fr)}}
+.formula .card b{display:block;font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.03em;margin:10px 0 6px}
+.formula .card p{color:var(--mute);font-size:14px}
+.dop{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.dop{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1200px){.dop{grid-template-columns:repeat(4,1fr)}}
+.dop .card p{color:var(--mute);font-size:15px;margin-top:8px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="logo" href="#"><b>Рокс<i>МОТО</i></b><span>× Deford · спрос</span></a>
+  <nav class="nav"><a href="#itog">Итог</a><a href="#sezon">Сезон</a><a href="#uslugi">Все услуги</a><a href="#kak">Как ищут</a><a href="#poisk">Поиск</a><a href="#metod">Как считали</a></nav>
+  <button class="tema" id="tema" aria-label="Сменить тему">◐</button>
+</div></header>
+
+<section class="hero">
+  <div class="bg"><img src="img/hero.webp" alt="Снегоходы в сервисе РоксМОТО"></div>
+  <div class="wrap">
+    <div class="kick">Спрос · Красноярск · декабрь 2026</div>
+    <h1>Ремонт и обслуживание техники в Красноярске ищут <b>11 267 раз в год</b></h1>
+    <p class="sub">Снегоходы, квадроциклы, мотоциклы, гидроциклы и мотосервис – по каждой из 97 услуг: сколько ищут, в какой месяц и есть ли под это страница на вашем сайте.</p>
+    <div class="btns"><a class="btn" href="roksmoto-spros-krasnoyarsk.xlsx">Скачать Excel ›</a><a class="btn ghost" href="../roksmoto-kp/">Как забрать этот спрос</a></div>
+    <div class="golos"><div>Коротко голосом – 1 минута</div><audio controls preload="none" src="itog.mp3"></audio></div>
+    <div class="feat">
+      <div><i></i><b>≈&nbsp;939 в месяц</b><span>и не ниже 772 даже в межсезонье</span></div>
+      <div><i></i><b>30 389 в год по краю</b><span>в 2,7 раза больше, чем в городе</span></div>
+      <div><i></i><b>4 772 в год – производство</b><span>покраска дисков, плазма, дуги, прицепы</span></div>
+    </div>
+  </div>
+</section>
+<main>
+<section class="section" id="itog"><div class="wrap">
+  <div class="head"><span class="tag">итог</span><h2>Сайт закрывает 5 страницами спрос, под который нужно 53</h2>
+  <p class="lead">Сейчас на сайте главная и 4 раздела техники, услуги – строками в списке. Под большинство запросов своей страницы нет, а значит, нет и места в поиске: по 13 из 24 главных запросов сайта нет в первой десятке Яндекса, в Google – ни по одному.</p></div>
+  <div class="stats"><div class="stat"><div class="city">Снегоходы</div><div class="num">2 874</div><small>запросов в год</small><div class="lid">Пик: <b>ноябрь</b> · край 13 423</div></div><div class="stat"><div class="city">Квадроциклы</div><div class="num">1 783</div><small>запросов в год</small><div class="lid">Пик: <b>июнь</b> · край 4 201</div></div><div class="stat"><div class="city">Мотоциклы</div><div class="num">5 647</div><small>запросов в год</small><div class="lid">Пик: <b>май</b> · край 12 451</div></div><div class="stat"><div class="city">Гидроциклы</div><div class="num">196</div><small>запросов в год</small><div class="lid">Пик: <b>июнь</b> · край 314</div></div><div class="stat"><div class="city">Мотосервис</div><div class="num">765</div><small>запросов в год</small><div class="lid">«мотосервис», «мотомастерская»</div></div><div class="stat"><div class="city">Производство</div><div class="num">4 772</div><small>запросов в год</small><div class="lid">покраска дисков, плазма, дуги, прицепы</div></div></div>
+</div></section>
+<section class="section" id="sezon"><div class="wrap">
+  <div class="head"><span class="tag">сезон</span><h2>Зимой ищут снегоходы, летом мотоциклы – спрос ровный круглый год</h2></div>
+  <div class="sez"><div class="leg"><span><i class="c-sneg"></i>Снегоходы</span><span><i class="c-moto"></i>Мотоциклы</span><span><i class="c-kvad"></i>Квадроциклы</span><span><i class="c-gidro"></i>Гидроциклы</span><span><i class="c-serv"></i>Мотосервис без вида техники</span></div><div class="cols" role="img" aria-label="Спрос по месяцам в Красноярске"><div class="col" title="Декабрь: 799"><b>799</b><div class="seg c-sneg" style="height:28.4%" title="Снегоходы: 362"></div><div class="seg c-moto" style="height:24.3%" title="Мотоциклы: 309"></div><div class="seg c-kvad" style="height:7.4%" title="Квадроциклы: 94"></div><div class="seg c-gidro" style="height:0.3%" title="Гидроциклы: 4"></div><div class="seg c-serv" style="height:2.4%" title="Мотосервис: 30"></div></div><div class="col" title="Январь: 772"><b>772</b><div class="seg c-sneg" style="height:33.5%" title="Снегоходы: 426"></div><div class="seg c-moto" style="height:22.2%" title="Мотоциклы: 282"></div><div class="seg c-kvad" style="height:3.1%" title="Квадроциклы: 40"></div><div class="seg c-gidro" style="height:0.8%" title="Гидроциклы: 10"></div><div class="seg c-serv" style="height:1.1%" title="Мотосервис: 14"></div></div><div class="col" title="Февраль: 850"><b>850</b><div class="seg c-sneg" style="height:34.3%" title="Снегоходы: 437"></div><div class="seg c-moto" style="height:24.7%" title="Мотоциклы: 315"></div><div class="seg c-kvad" style="height:6.1%" title="Квадроциклы: 78"></div><div class="seg c-gidro" style="height:0.3%" title="Гидроциклы: 4"></div><div class="seg c-serv" style="height:1.3%" title="Мотосервис: 16"></div></div><div class="col" title="Март: 787"><b>787</b><div class="seg c-sneg" style="height:17.1%" title="Снегоходы: 218"></div><div class="seg c-moto" style="height:32.1%" title="Мотоциклы: 408"></div><div class="seg c-kvad" style="height:7.4%" title="Квадроциклы: 94"></div><div class="seg c-gidro" style="height:0.3%" title="Гидроциклы: 4"></div><div class="seg c-serv" style="height:4.9%" title="Мотосервис: 63"></div></div><div class="col" title="Апрель: 954"><b>954</b><div class="seg c-sneg" style="height:5.0%" title="Снегоходы: 64"></div><div class="seg c-moto" style="height:46.7%" title="Мотоциклы: 594"></div><div class="seg c-kvad" style="height:14.8%" title="Квадроциклы: 189"></div><div class="seg c-gidro" style="height:0.5%" title="Гидроциклы: 7"></div><div class="seg c-serv" style="height:7.9%" title="Мотосервис: 100"></div></div><div class="col" title="Май: 1273"><b>1273</b><div class="seg c-sneg" style="height:5.9%" title="Снегоходы: 75"></div><div class="seg c-moto" style="height:66.5%" title="Мотоциклы: 847"></div><div class="seg c-kvad" style="height:17.8%" title="Квадроциклы: 227"></div><div class="seg c-gidro" style="height:2.2%" title="Гидроциклы: 28"></div><div class="seg c-serv" style="height:7.5%" title="Мотосервис: 96"></div></div><div class="col" title="Июнь: 1016"><b>1016</b><div class="seg c-sneg" style="height:2.7%" title="Снегоходы: 34"></div><div class="seg c-moto" style="height:44.3%" title="Мотоциклы: 564"></div><div class="seg c-kvad" style="height:18.9%" title="Квадроциклы: 241"></div><div class="seg c-gidro" style="height:4.4%" title="Гидроциклы: 56"></div><div class="seg c-serv" style="height:9.5%" title="Мотосервис: 121"></div></div><div class="col" title="Июль: 1026"><b>1026</b><div class="seg c-sneg" style="height:11.2%" title="Снегоходы: 143"></div><div class="seg c-moto" style="height:45.4%" title="Мотоциклы: 578"></div><div class="seg c-kvad" style="height:10.8%" title="Квадроциклы: 137"></div><div class="seg c-gidro" style="height:2.2%" title="Гидроциклы: 28"></div><div class="seg c-serv" style="height:11.0%" title="Мотосервис: 140"></div></div><div class="col" title="Август: 915"><b>915</b><div class="seg c-sneg" style="height:5.0%" title="Снегоходы: 64"></div><div class="seg c-moto" style="height:47.8%" title="Мотоциклы: 608"></div><div class="seg c-kvad" style="height:13.4%" title="Квадроциклы: 170"></div><div class="seg c-gidro" style="height:0.8%" title="Гидроциклы: 10"></div><div class="seg c-serv" style="height:4.9%" title="Мотосервис: 63"></div></div><div class="col" title="Сентябрь: 915"><b>915</b><div class="seg c-sneg" style="height:7.7%" title="Снегоходы: 98"></div><div class="seg c-moto" style="height:41.5%" title="Мотоциклы: 528"></div><div class="seg c-kvad" style="height:15.2%" title="Квадроциклы: 194"></div><div class="seg c-gidro" style="height:3.3%" title="Гидроциклы: 42"></div><div class="seg c-serv" style="height:4.2%" title="Мотосервис: 53"></div></div><div class="col" title="Октябрь: 793"><b>793</b><div class="seg c-sneg" style="height:21.9%" title="Снегоходы: 279"></div><div class="seg c-moto" style="height:23.2%" title="Мотоциклы: 295"></div><div class="seg c-kvad" style="height:13.9%" title="Квадроциклы: 177"></div><div class="seg c-gidro" style="height:0.0%" title="Гидроциклы: 0"></div><div class="seg c-serv" style="height:3.3%" title="Мотосервис: 42"></div></div><div class="col" title="Ноябрь: 1167"><b>1167</b><div class="seg c-sneg" style="height:52.9%" title="Снегоходы: 674"></div><div class="seg c-moto" style="height:25.1%" title="Мотоциклы: 319"></div><div class="seg c-kvad" style="height:11.2%" title="Квадроциклы: 142"></div><div class="seg c-gidro" style="height:0.3%" title="Гидроциклы: 4"></div><div class="seg c-serv" style="height:2.2%" title="Мотосервис: 28"></div></div></div><div class="lab"><span>дек</span><span>янв</span><span>фев</span><span>мар</span><span>апр</span><span>май</span><span>июн</span><span>июл</span><span>авг</span><span>сен</span><span>окт</span><span>ноя</span></div></div>
+  <div class="vyvod">Пик снегоходов – ноябрь (674), мотоциклов – май (847). Страницу под сезон выпускаем за 2–3 месяца до пика: поиску нужно время, чтобы поднять её.</div>
+</div></section>
+<section class="section" id="uslugi"><div class="wrap">
+  <div class="head"><span class="tag">все услуги</span><h2>Сколько ищут каждую услугу</h2>
+  <p class="lead">Запросов в Яндексе по Красноярску. Услуги внутри раздела вложены в общий спрос раздела, поэтому строки между собой не складываются – итог по разделу посчитан отдельно.</p></div>
+  <div class="head" style="margin:48px 0 0"><h3>Снегоходы · всего 2 874 в год</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт снегоходов – весь раздел</td><td class="n">128</td><td class="n">734</td><td class="n">3 211</td><td>ноябрь</td><td>есть</td></tr><tr><td>Ремонт и настройка вариатора</td><td class="n">60</td><td class="n">344</td><td class="n">1 611</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Замена масла в снегоходе</td><td class="n">48</td><td class="n">275</td><td class="n">802</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт и чистка карбюратора</td><td class="n">37</td><td class="n">212</td><td class="n">1 312</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Замена ремня вариатора</td><td class="n">32</td><td class="n">184</td><td class="n">518</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт снегоходов BRP Ski-Doo</td><td class="n">24</td><td class="n">180</td><td class="n">428</td><td>ноябрь</td><td>нет</td></tr><tr><td>Ремонт редуктора и коробки</td><td class="n">28</td><td class="n">161</td><td class="n">621</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Тюнинг снегохода</td><td class="n">26</td><td class="n">132</td><td class="n">447</td><td>январь</td><td>нет</td></tr><tr><td>Техобслуживание (ТО) снегохода</td><td class="n">28</td><td class="n">120</td><td class="n">309</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт снегоходов Буран</td><td class="n">23</td><td class="n">105</td><td class="n">388</td><td>февраль</td><td>нет</td></tr><tr><td>Ремонт подвески и амортизаторов</td><td class="n">18</td><td class="n">103</td><td class="n">481</td><td>ноябрь</td><td>нет</td></tr><tr><td>Хранение и консервация снегохода</td><td class="n">6</td><td class="n">86</td><td class="n">315</td><td>ноябрь</td><td>нет</td></tr><tr><td>Диагностика снегохода</td><td class="n">14</td><td class="n">80</td><td class="n">286</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт и замена гусеницы</td><td class="n">13</td><td class="n">75</td><td class="n">537</td><td>ноябрь</td><td>нет</td></tr><tr><td>Сервис и мастерская снегоходов</td><td class="n">14</td><td class="n">68</td><td class="n">185</td><td>ноябрь</td><td>есть</td></tr><tr><td>Ремонт снегоходов Тайга</td><td class="n">9</td><td class="n">59</td><td class="n">570</td><td>декабрь</td><td>нет</td></tr><tr><td>Ремонт коленвала</td><td class="n">10</td><td class="n">57</td><td class="n">262</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт электрики снегохода</td><td class="n">10</td><td class="n">57</td><td class="n">388</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт двигателя снегохода</td><td class="n">7</td><td class="n">40</td><td class="n">234</td><td>ноябрь</td><td>строка в списке</td></tr><tr><td>Ремонт рамы и сварка</td><td class="n">6</td><td class="n">34</td><td class="n">45</td><td>ноябрь</td><td>нет</td></tr><tr><td>Ремонт снегоходов Yamaha</td><td class="n">3</td><td class="n">17</td><td class="n">20</td><td>ноябрь</td><td>нет</td></tr><tr><td>Ремонт снегоходов Polaris</td><td class="n">2</td><td class="n">11</td><td class="n">13</td><td>ноябрь</td><td>нет</td></tr><tr><td>Ремонт снегоходов Lynx</td><td class="n">1</td><td class="n">6</td><td class="n">7</td><td>декабрь</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Квадроциклы · всего 1 783 в год</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт квадроциклов – весь раздел</td><td class="n">111</td><td class="n">704</td><td class="n">1 345</td><td>июнь</td><td>есть</td></tr><tr><td>Ремонт двигателя квадроцикла</td><td class="n">53</td><td class="n">336</td><td class="n">361</td><td>июнь</td><td>строка в списке</td></tr><tr><td>Ремонт квадроциклов BRP Can-Am</td><td class="n">53</td><td class="n">336</td><td class="n">336</td><td>июнь</td><td>нет</td></tr><tr><td>Ремонт подвески и амортизаторов</td><td class="n">41</td><td class="n">260</td><td class="n">317</td><td>июнь</td><td>строка в списке</td></tr><tr><td>Тюнинг квадроцикла</td><td class="n">7</td><td class="n">224</td><td class="n">1 184</td><td>май</td><td>нет</td></tr><tr><td>Техобслуживание (ТО) квадроцикла</td><td class="n">6</td><td class="n">146</td><td class="n">608</td><td>февраль</td><td>строка в списке</td></tr><tr><td>Замена масла в квадроцикле</td><td class="n">34</td><td class="n">103</td><td class="n">218</td><td>сентябрь</td><td>строка в списке</td></tr><tr><td>Ремонт и настройка вариатора</td><td class="n">12</td><td class="n">76</td><td class="n">253</td><td>май</td><td>строка в списке</td></tr><tr><td>Сервис и мастерская квадроциклов</td><td class="n">13</td><td class="n">70</td><td class="n">113</td><td>ноябрь</td><td>есть</td></tr><tr><td>Ремонт тормозов</td><td class="n">8</td><td class="n">51</td><td class="n">89</td><td>июнь</td><td>строка в списке</td></tr><tr><td>Хранение и консервация квадроцикла</td><td class="n">2</td><td class="n">33</td><td class="n">38</td><td>декабрь</td><td>нет</td></tr><tr><td>Ремонт редуктора и коробки</td><td class="n">4</td><td class="n">25</td><td class="n">29</td><td>апрель</td><td>строка в списке</td></tr><tr><td>Диагностика квадроцикла</td><td class="n">3</td><td class="n">18</td><td class="n">21</td><td>апрель</td><td>строка в списке</td></tr><tr><td>Ремонт квадроциклов Stels</td><td class="n">5</td><td class="n">14</td><td class="n">28</td><td>май</td><td>нет</td></tr><tr><td>Замена ремня вариатора</td><td class="n">2</td><td class="n">13</td><td class="n">15</td><td>май</td><td>строка в списке</td></tr><tr><td>Шиномонтаж квадроциклов</td><td class="n">2</td><td class="n">13</td><td class="n">15</td><td>май</td><td>строка в списке</td></tr><tr><td>Ремонт электрики квадроцикла</td><td class="n">1</td><td class="n">6</td><td class="n">7</td><td>апрель</td><td>строка в списке</td></tr><tr><td>Ремонт квадроциклов CFMoto</td><td class="n">1</td><td class="n">6</td><td class="n">7</td><td>апрель</td><td>нет</td></tr><tr><td>Ремонт квадроциклов Segway</td><td class="n">1</td><td class="n">6</td><td class="n">7</td><td>апрель</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Мотоциклы · всего 5 647 в год</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт мотоциклов – весь раздел</td><td class="n">70</td><td class="n">1 588</td><td class="n">3 221</td><td>май</td><td>есть</td></tr><tr><td>Мотосервис и мотомастерская</td><td class="n">28</td><td class="n">765</td><td class="n">1 339</td><td>июль</td><td>есть</td></tr><tr><td>Ремонт скутеров и мопедов</td><td class="n">20</td><td class="n">583</td><td class="n">1 691</td><td>август</td><td>нет</td></tr><tr><td>Тюнинг мотоцикла</td><td class="n">25</td><td class="n">437</td><td class="n">891</td><td>июль</td><td>нет</td></tr><tr><td>Ремонт эндуро и кроссовых</td><td class="n">12</td><td class="n">434</td><td class="n">832</td><td>июнь</td><td>нет</td></tr><tr><td>Техобслуживание (ТО) мотоцикла</td><td class="n">19</td><td class="n">377</td><td class="n">556</td><td>январь</td><td>строка в списке</td></tr><tr><td>Регулировка клапанов</td><td class="n">16</td><td class="n">363</td><td class="n">839</td><td>май</td><td>нет</td></tr><tr><td>Хранение мотоцикла зимой</td><td class="n">20</td><td class="n">353</td><td class="n">512</td><td>октябрь</td><td>нет</td></tr><tr><td>Шиномонтаж мотоциклов</td><td class="n">5</td><td class="n">276</td><td class="n">1 270</td><td>июнь</td><td>строка в списке</td></tr><tr><td>Ремонт вилки и подвески</td><td class="n">12</td><td class="n">272</td><td class="n">476</td><td>май</td><td>строка в списке</td></tr><tr><td>Ремонт двигателя мотоцикла</td><td class="n">3</td><td class="n">219</td><td class="n">252</td><td>август</td><td>строка в списке</td></tr><tr><td>Замена масла в мотоцикле</td><td class="n">9</td><td class="n">204</td><td class="n">567</td><td>май</td><td>строка в списке</td></tr><tr><td>Покраска мотоцикла</td><td class="n">5</td><td class="n">197</td><td class="n">906</td><td>август</td><td>нет</td></tr><tr><td>Ремонт электрики мотоцикла</td><td class="n">6</td><td class="n">136</td><td class="n">317</td><td>май</td><td>строка в списке</td></tr><tr><td>Компьютерная диагностика мотоцикла</td><td class="n">4</td><td class="n">120</td><td class="n">138</td><td>май</td><td>строка в списке</td></tr><tr><td>Ремонт тормозов</td><td class="n">5</td><td class="n">113</td><td class="n">136</td><td>май</td><td>строка в списке</td></tr><tr><td>Ремонт и чистка карбюратора</td><td class="n">5</td><td class="n">45</td><td class="n">207</td><td>май</td><td>строка в списке</td></tr><tr><td>Замена цепи и звёзд</td><td class="n">2</td><td class="n">45</td><td class="n">52</td><td>май</td><td>нет</td></tr><tr><td>Подготовка мотоцикла к сезону</td><td class="n">7</td><td class="n">39</td><td class="n">45</td><td>июнь</td><td>нет</td></tr><tr><td>Ремонт мотоциклов BMW</td><td class="n">0</td><td class="n">12</td><td class="n">14</td><td>май</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Гидроциклы · всего 196 в год</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт гидроциклов – весь раздел</td><td class="n">1</td><td class="n">56</td><td class="n">64</td><td>июнь</td><td>есть</td></tr><tr><td>Консервация и хранение гидроцикла</td><td class="n">1</td><td class="n">14</td><td class="n">16</td><td>июнь</td><td>нет</td></tr><tr><td>Ремонт гидроциклов Yamaha</td><td class="n">1</td><td class="n">6</td><td class="n">7</td><td>июнь</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Похожее</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт лодочных моторов</td><td class="n">69</td><td class="n">1 243</td><td class="n">2 144</td><td>июль</td><td>нет</td></tr><tr><td>Ремонт мотобуксировщиков</td><td class="n">5</td><td class="n">32</td><td class="n">154</td><td>май</td><td>нет</td></tr><tr><td>Ремонт электромотоциклов и электропитбайков</td><td class="n">1</td><td class="n">17</td><td class="n">20</td><td>май</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Производство</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Покраска дисков</td><td class="n">200</td><td class="n">3 541</td><td class="n">5 489</td><td>апрель</td><td>нет</td></tr><tr><td>Тюнинг и доработка прицепов</td><td class="n">74</td><td class="n">503</td><td class="n">775</td><td>июль</td><td>нет</td></tr><tr><td>Порошковая покраска дисков</td><td class="n">38</td><td class="n">502</td><td class="n">687</td><td>апрель</td><td>нет</td></tr><tr><td>Плазменная резка металла</td><td class="n">44</td><td class="n">436</td><td class="n">1 308</td><td>апрель</td><td>нет</td></tr><tr><td>Изготовление дуг и кенгурятников</td><td class="n">46</td><td class="n">292</td><td class="n">717</td><td>май</td><td>нет</td></tr></table></div><div class="head" style="margin:48px 0 0"><h3>Общие</h3></div><div class="tw"><table><tr><th>Услуга</th><th>За 30 дней</th><th>За год</th><th>Край, за год</th><th>Пик</th><th>Сейчас на сайте</th></tr><tr><td>Ремонт и сервис мототехники</td><td class="n">4</td><td class="n">153</td><td class="n">176</td><td>май</td><td>есть</td></tr></table></div>
+</div></section>
+<section class="section" id="kak"><div class="wrap">
+  <div class="head"><span class="tag">как ищут</span><h2>Какими словами ищут – за последние 30 дней</h2>
+  <p class="lead">Эти слова идут в заголовки и тексты страниц. Полный список – в Excel, лист «Как ищут».</p></div>
+  <div class="karta"><div class="card"><h3>Ремонт мотоциклов</h3><p class="mute" style="margin-top:10px;font-size:15px">ремонт мотоцикла <b>75</b> · ремонт мотоцикла урал <b>19</b> · ремонт мотоцикла красноярск <b>16</b> · ремонт обслуживание мотоциклов <b>8</b> · ремонт головки мотоцикла урал <b>6</b> · ремонт головок мотоцикла <b>6</b> · ремонт автомобилей мотоциклов <b>6</b></p></div><div class="card"><h3>Мотосервис и мотомастерская</h3><p class="mute" style="margin-top:10px;font-size:15px">мотосервис <b>16</b> · мотомастерская <b>11</b> · мотосервис красноярск <b>7</b> · мотомастерская сани четодела <b>2</b> · мотосервис новосибирск <b>2</b> · мотосервис ктм <b>1</b> · замена масла в мотосервисе <b>1</b></p></div><div class="card"><h3>Ремонт снегоходов</h3><p class="mute" style="margin-top:10px;font-size:15px">ремонт снегоходов <b>133</b> · ремонт снегоходов в красноярске <b>22</b> · ремонт снегохода буран <b>22</b> · ремонт амортизаторов снегохода <b>10</b> · ремонт снегоходов brp <b>10</b> · ремонт снегохода брп <b>9</b> · тормозной суппорт снегохода брп ремонт <b>9</b></p></div><div class="card"><h3>Ремонт квадроциклов</h3><p class="mute" style="margin-top:10px;font-size:15px">ремонт квадроциклов <b>119</b> · ремонт двигателя квадроцикла <b>53</b> · ремонт квадроциклов брп <b>52</b> · ремонт двигателя квадроцикл брп <b>51</b> · ремонт квадроциклов в красноярске <b>41</b> · ремонт амортизаторов квадроцикла <b>38</b> · ремонт амортизаторов на квадроциклы в красноярске <b>37</b></p></div><div class="card"><h3>Ремонт скутеров и мопедов</h3><p class="mute" style="margin-top:10px;font-size:15px">ремонт скутера <b>15</b> · ремонт мопеда <b>9</b> · скутер хонда ремонт <b>3</b> · обслуживание скутера <b>1</b> · ремонт вариатора скутера <b>1</b> · ремонт мотоциклов скутеров <b>1</b> · ремонт скутера yamaha jog <b>1</b></p></div><div class="card"><h3>Тюнинг мотоцикла</h3><p class="mute" style="margin-top:10px;font-size:15px">тюнинг мотоцикла <b>28</b> · тюнинг мотоцикла урал <b>5</b> · тюнинг глушителей мотоциклов <b>5</b> · мотоцикл круизер тюнинг <b>3</b> · тюнинг мотоцикла урал одиночка <b>2</b> · тюнинг коммутатора мотоцикла <b>1</b> · тюнинг мотора мотоцикла <b>1</b></p></div><div class="card"><h3>Ремонт эндуро и кроссовых</h3><p class="mute" style="margin-top:10px;font-size:15px">ремонт эндуро <b>7</b> · обслуживание эндуро <b>4</b> · ремонт амортизаторов эндуро <b>1</b> · ремонт заднего амортизатора эндуро <b>1</b> · ремонт эндуро 250 <b>1</b> · ремонт эндуро мотоциклов <b>1</b> · эндуро сервис <b>1</b></p></div><div class="card"><h3>Техобслуживание (ТО) мотоцикла</h3><p class="mute" style="margin-top:10px;font-size:15px">обслуживание мотоцикла <b>19</b> · ремонт обслуживание мотоциклов <b>8</b> · техническое обслуживание мотоцикла <b>3</b> · техническое обслуживание ремонт мотоциклов <b>3</b> · обслуживание вилки мотоцикла <b>2</b> · обслуживание передней вилки мотоцикла <b>2</b> · сезонное обслуживание мотоцикла <b>2</b></p></div></div>
+</div></section>
+<section class="section" id="poisk"><div class="wrap">
+  <div class="head"><span class="tag">поиск</span><h2>Где сайт стоит сейчас</h2><p class="lead">Место roksmoto.ru в первой десятке, Красноярск, 20.12.2026.</p></div>
+  <div class="tw"><table><tr><th>Запрос</th><th>Яндекс, Красноярск</th><th>Google, Красноярск</th></tr><tr><td>ремонт снегоходов красноярск</td><td class="n"><span class="pos mid">4</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>обслуживание снегоходов красноярск</td><td class="n"><span class="pos mid">6</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт вариатора снегохода</td><td class="n"><span class="pos top">3</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт двигателя снегохода</td><td class="n"><span class="pos mid">6</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт снегохода brp</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт снегохода буран</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>тюнинг снегохода красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт подвески снегохода</td><td class="n"><span class="pos mid">7</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт квадроциклов красноярск</td><td class="n"><span class="pos mid">4</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт квадроцикла cfmoto</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>обслуживание квадроцикла</td><td class="n"><span class="pos mid">5</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт вариатора квадроцикла</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт мотоциклов красноярск</td><td class="n"><span class="pos mid">8</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>мотосервис красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>шиномонтаж мотоциклов красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>хранение мотоциклов красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>техобслуживание мотоцикла</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт питбайков красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт эндуро</td><td class="n"><span class="pos mid">9</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт гидроциклов красноярск</td><td class="n"><span class="pos mid">4</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>консервация гидроцикла</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт лодочных моторов красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>ремонт мототехники красноярск</td><td class="n"><span class="pos mid">7</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>порошковая покраска дисков красноярск</td><td class="n"><span class="pos no">нет в топ-10</span></td><td class="n"><span class="pos no">нет в топ-10</span></td></tr><tr><td>роксмото</td><td class="n"><span class="pos top">1</span></td><td class="n"><span class="pos top">2</span></td></tr></table></div>
+  <div class="vyvod">Яндекс уже ставит сайт в десятку по 11 запросам из 24, в первую тройку – по 1. По маркам, хранению, шиномонтажу, тюнингу и покраске сайта нет: под эти запросы на нём нет страниц.</div>
+</div></section>
+<section class="section" id="metod"><div class="wrap">
+  <div class="head"><span class="tag">как считали</span><h2>Откуда цифры</h2></div>
+  <div class="card"><ul style="list-style:none;display:grid;gap:10px;color:var(--mute)">
+    <li>Яндекс Вордстат: последние 30 дней на 20.12.2026 и история по месяцам, декабрь 2025 – ноябрь 2026.</li>
+    <li>Регионы: Красноярск и Красноярский край целиком.</li>
+    <li>Каждая услуга – один объединённый запрос: синонимы («ремонт», «замена», «переборка») посчитаны один раз.</li>
+    <li>Вычтены «своими руками», видео, инструкции, схемы, запчасти, «купить», вакансии и игрушки.</li>
+    <li>Это спрос только Яндекса: в Google ищут ещё примерно четверть сверху.</li>
+  </ul></div>
+  <div class="dl"><a class="btn" href="roksmoto-spros-krasnoyarsk.xlsx">Скачать Excel: 97 услуг, по месяцам ›</a></div>
+</div></section>
+</main>
+<footer class="wrap"><div class="card">
+  <span>РоксМОТО · Красноярск, Дудинская 1 стр. 4</span>
+  <span>Подготовила студия Deford · Артём Галимов · декабрь 2026</span>
+</div></footer>
+<div id="lb"><button aria-label="Закрыть">×</button><img alt=""></div>
+<script>
+(function(){
+  var b=document.getElementById('tema');
+  b.onclick=function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('tema',t)}catch(e){}};
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('[data-lb] img').forEach(function(i){i.onclick=function(){li.src=i.src;lb.style.display='flex'}});
+  lb.onclick=function(e){if(e.target!==li)lb.style.display='none'};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.style.display='none'});
+})();
+</script>
+</body>
+</html>
