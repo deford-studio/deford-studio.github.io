@@ -240,6 +240,14 @@ html[data-theme=dark] footer .ld{display:none}
 @media(max-width:600px){.hero .wrap{padding-top:120px}.top .logo span{display:none}}
 
 .split>*{min-width:0}
+.old{text-decoration:line-through;opacity:.5;font-weight:400}
+.price .old{font-size:28px}
+.cena .big .old{display:block;font-size:30px;margin-bottom:4px}
+.adm{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.adm{grid-template-columns:1fr 1fr}.adm .wide{grid-column:1/-1}}
+.adm figure{margin:0;background:var(--card);border-radius:var(--r);padding:clamp(14px,1.6vw,20px)}
+.adm figcaption{margin-top:12px;font-size:15px;color:var(--mute)}
+.adm figcaption b{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:4px}
 .top .logo b{font-weight:600;letter-spacing:.02em;font-size:15px}.top .logo b i{font-style:normal;color:var(--or)}
 .sez{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,30px);margin-top:12px}
 .sez .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:240px;margin-top:42px}
@@ -295,7 +303,7 @@ html[data-theme=dark] .c-moto{background:#d9d9d6}
       <a class="btn" href="#karta">Карта сайта ›</a>
       <a class="btn ghost" href="#prognoz">Прогноз заявок</a>
     </div>
-    <div class="golos"><div>Коротко голосом – полторы минуты</div><audio controls preload="none" src="itog.mp3"></audio></div>
+    <div class="golos"><div>Коротко голосом – 2 минуты</div><audio controls preload="none" src="itog.mp3"></audio></div>
     <div class="feat">
       <div><i></i><b>10 944 запросов в год</b><span>ремонт и обслуживание техники, только Красноярск</span></div>
       <div><i></i><b>5 → 53 страниц</b><span>своя страница у каждой услуги и марки, которую ищут</span></div>
@@ -336,12 +344,13 @@ html[data-theme=dark] .c-moto{background:#d9d9d6}
       </ul>
     </div>
     <div class="card dark">
-      <div class="k">Сколько стоит</div>
-      <div class="price"><span class="num">35 000 ₽</span><span>в месяц</span></div>
+      <div class="k">Перенос сайта на код</div>
+      <div class="price"><span class="old">120 000 ₽</span><span class="num">35 000 ₽</span></div>
       <ul>
-        <li>Страницы услуг, блог, кейсы, тексты и разметка для нейросетей</li>
+        <li>Вы наш клиент – поэтому переносим сайт с Тильды на код за 35 000 ₽ разово</li>
         <li>Кабинет: заявки, Метрика, позиции в поиске</li>
-        <li>Отчёт и сверка по цифрам раз в месяц</li>
+        <li>Продвижение – отдельно, после переноса</li>
+        <li><b>Предложение действует до 15.01.2027</b></li>
       </ul>
     </div>
   </div>
@@ -462,25 +471,42 @@ html[data-theme=dark] .c-moto{background:#d9d9d6}
   </div>
 </div></section>
 
+<section class="section" id="kabinet"><div class="wrap">
+  <div class="head"><span class="tag">кабинет</span><h2>Свой кабинет: заявки, аналитика и SEO в одном месте</h2>
+  <p class="lead">Так выглядит кабинет у наших сервисов. Видно каждую заявку и откуда пришёл клиент, сколько дал каждый канал и где сайт в Яндексе и Google.</p></div>
+  <div class="adm">
+    <figure class="wide"><div class="shot" data-lb><img src="img/ev-zayavki.webp" alt="Заявки в кабинете" loading="lazy"></div><figcaption><b>Заявки</b>Формы, звонки и мессенджеры на одной доске: этап работы, откуда пришёл клиент и с какой страницы. Имена и телефоны скрыты.</figcaption></figure>
+    <figure><div class="shot" data-lb><img src="img/ts-god.webp" alt="Метрика в кабинете" loading="lazy"></div><figcaption><b>Метрика</b>Визиты, целевые действия и конверсия за неделю, месяц, квартал и год.</figcaption></figure>
+    <figure><div class="shot" data-lb><img src="img/ts-pozicii.webp" alt="Позиции в кабинете" loading="lazy"></div><figcaption><b>SEO и позиции</b>Запросы с показами, топ-3 и топ-10 в Яндексе и Google – из Вебмастера и Search Console.</figcaption></figure>
+    <figure class="wide"><div class="shot" data-lb><img src="img/ts-kanaly.webp" alt="Каналы в кабинете" loading="lazy"></div><figcaption><b>Каналы</b>Сколько визитов и обращений дал каждый канал: поиск, карты, нейросети, Дзен, реклама.</figcaption></figure>
+  </div>
+</div></section>
+
 <section class="section" id="keysy"><div class="wrap">
-  <div class="head"><span class="tag">кейсы</span><h2>Так это уже работает у наших сервисов</h2></div>
+  <div class="head"><span class="tag">SEO-кейсы</span><h2>Так поиск уже приводит клиентов нашим сервисам</h2></div>
   <div class="keys">
     <div class="card">
-      <h3>EV Service, Новосибирск</h3>
-      <p class="mute" style="margin-top:8px">Сервис электромобилей и гибридов. Запустили новый сайт и каждый месяц добавляем страницы марок, моделей и услуг. Рекламы нет – только поиск.</p>
+      <h3>TEYES Sibir, Новосибирск</h3>
+      <p class="mute" style="margin-top:8px">Установка мультимедиа, сигнализаций и автозвука. Сайт со страницами под услуги и модели машин.</p>
       <div class="nums">
-        <div><div class="num">50,8%</div><small>ответов нейросетей называют сервис – 1-е место из 15 в городе</small></div>
-        <div><div class="num">2 месяца</div><small>от запуска сайта до первого места в нейросетях</small></div>
+        <div><div class="num">2&nbsp;370</div><small>обращений с сайта за год: формы, звонки, мессенджеры</small></div>
+        <div><div class="num">1&nbsp;125</div><small>из них – из поиска Яндекса и Google, без рекламы</small></div>
       </div>
-      <div class="shot" data-lb style="margin-top:18px"><img src="img/sait-ev-sibir.webp" alt="Сайт EV Service" loading="lazy"></div>
+      <div class="shot" data-lb style="margin-top:18px"><img src="img/ts-poisk.webp" alt="Визиты и заявки из поиска TEYES Sibir за год" loading="lazy"></div>
     </div>
     <div class="card">
-      <h3>Кабинет с заявками и цифрами</h3>
-      <p class="mute" style="margin-top:8px">У вас будет свой кабинет: заявки с сайта в одном списке, откуда пришёл клиент, Метрика, позиции в Яндексе и Google. Раз в месяц сверяемся по этим цифрам.</p>
-      <div class="chips"><span>заявки: формы, звонки, мессенджеры</span><span>откуда пришёл клиент</span><span>Метрика и каналы</span><span>позиции в Яндексе и Google</span><span>запросы из Вебмастера</span><span>отчёт раз в месяц</span></div>
+      <h3>EV Service, Новосибирск</h3>
+      <p class="mute" style="margin-top:8px">Сервис электромобилей и гибридов. Новый сайт с середины октября, рекламы нет – только поиск.</p>
+      <div class="nums">
+        <div><div class="num">348</div><small>обращений за 2 месяца работы сайта, 236 – из поиска</small></div>
+        <div><div class="num">18 → 669</div><small>визитов из поиска в месяц: сентябрь → ноябрь</small></div>
+      </div>
+      <div class="shot" data-lb style="margin-top:18px"><img src="img/ev-poisk.webp" alt="Визиты и заявки из поиска EV Service" loading="lazy"></div>
+      <p class="mute" style="margin-top:14px;font-size:14px">И 50,8% ответов нейросетей называют сервис – 1-е место из 15 в городе.</p>
     </div>
   </div>
-  <p class="note">Нейросети – замер AI Semantica, 10.12.2026.</p>
+  <div class="vyvod">Сколько обращений даёт поиск, зависит от спроса в нише и городе. У TEYES и EV – Новосибирск и свои услуги; для РоксМОТО прогноз посчитан по спросу Красноярска – он выше, в блоке «Прогноз».</div>
+  <p class="note">Яндекс Метрика в нашем кабинете: TEYES Sibir – 21.12.2025–20.12.2026, EV Service – 21.09–20.12.2026. Нейросети – замер AI Semantica, 10.12.2026.</p>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -494,39 +520,15 @@ html[data-theme=dark] .c-moto{background:#d9d9d6}
   <p class="note">Подключаются по желанию, стоимость – после короткого брифа.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
-  <div class="head"><span class="tag">что входит</span><h2>Это развитие сайта – прочная база для поиска и нейросетей</h2></div>
-  <div class="vh">
-    <div class="card da"><h3>Входит в 35 000 ₽ в месяц</h3>
-      <ul>
-        <li>Замер видимости в нейросетях и разбор конкурентов в поиске – в первый месяц</li>
-        <li>Страницы услуг, марок и разделов по карте сайта – ≈&nbsp;53 за год</li>
-        <li>Кейсы работ и статьи – до 15 в месяц</li>
-        <li>Тексты, цены «от» и разметка для ответов нейросетей</li>
-        <li>Доработка вышедших страниц по позициям и заявкам</li>
-        <li>Кабинет: заявки, Метрика, поиск, позиции</li>
-        <li>Отчёт и сверка раз в месяц</li>
-      </ul>
-    </div>
-    <div class="card net"><h3>Подключается отдельно</h3>
-      <ul>
-        <li>ИИ-консультант, CRM с записью, сквозная аналитика, телефония</li>
-        <li>Карточки на Яндекс Картах и 2ГИС</li>
-        <li>Ссылки на сайт и размещения</li>
-        <li>Реклама в Яндекс Директе</li>
-        <li>Фото- и видеосъёмка сервиса</li>
-      </ul>
-    </div>
-  </div>
-</div></section>
 
 <section class="section" id="cena"><div class="wrap">
-  <div class="head"><span class="tag">стоимость</span><h2>35 000 ₽ в месяц – сайт растёт весь год</h2></div>
+  <div class="head"><span class="tag">стоимость</span><h2>Перенос сайта на код – 35 000 ₽ вместо 120 000 ₽</h2></div>
   <div class="cena">
     <div class="card big">
-      <div class="num">35 000 ₽</div>
-      <p>в месяц. Каждый месяц – новые страницы по спросу и сезону, кейсы и статьи, доработка по аналитике и отчёт в кабинете.</p>
-      <div class="min"><b>≈&nbsp;53 страниц</b><span style="color:rgba(255,255,255,.65)">за год вместо 5 сейчас</span></div>
+      <div class="num"><span class="old">120 000 ₽</span>35 000 ₽</div>
+      <p>Вы наш клиент – поэтому переносим сайт с Тильды на код за 35 000 ₽ разово. Сайт на коде – основа для страниц под каждую услугу, кабинета с заявками и аналитикой. Продвижение – отдельно, обсудим после переноса.</p>
+      <p style="margin-top:10px;font-weight:600">Предложение действует до 15 января 2027 года.</p>
+      <div class="min"><b>≈&nbsp;53 страниц</b><span style="color:rgba(255,255,255,.65)">под спрос – с продвижением, вместо 5 сейчас</span></div>
     </div>
     <div class="photo" style="border-radius:var(--r);overflow:hidden;min-height:280px"><img src="img/enduro.webp" alt="Мотоциклы в сервисе РоксМОТО" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
   </div>

@@ -240,6 +240,14 @@ html[data-theme=dark] footer .ld{display:none}
 @media(max-width:600px){.hero .wrap{padding-top:120px}.top .logo span{display:none}}
 
 .split>*{min-width:0}
+.old{text-decoration:line-through;opacity:.5;font-weight:400}
+.price .old{font-size:28px}
+.cena .big .old{display:block;font-size:30px;margin-bottom:4px}
+.adm{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.adm{grid-template-columns:1fr 1fr}.adm .wide{grid-column:1/-1}}
+.adm figure{margin:0;background:var(--card);border-radius:var(--r);padding:clamp(14px,1.6vw,20px)}
+.adm figcaption{margin-top:12px;font-size:15px;color:var(--mute)}
+.adm figcaption b{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:4px}
 .top .logo b{font-weight:600;letter-spacing:.02em;font-size:15px}.top .logo b i{font-style:normal;color:var(--or)}
 .sez{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,30px);margin-top:12px}
 .sez .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:240px;margin-top:42px}
