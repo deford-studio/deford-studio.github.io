@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>EV Service – итоги поиска за декабрь</title>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/inter-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--ink:#1e1e1e;--ink-soft:#282828;--page:#eceef2;--card:#fff;--border:#d9dedc;--brand:#0b4442;--brand-alt:#005653;--brand-dark:#003c39;
+--mut:rgba(40,40,40,.55);--body:rgba(0,0,0,.7);--mut-dark:rgba(255,255,255,.72);--glass:rgba(255,255,255,.1);
+--r-sm:8px;--r-md:10px;--r-lg:16px;--r-xl:20px;--pad:clamp(16px,4vw,50px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--page);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.w{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+h1{font-weight:500;font-size:clamp(28px,1.228rem + 2.455vw,55px);line-height:1.08;letter-spacing:-.01em}
+h2{font-weight:500;font-size:clamp(25px,1.034rem + 2.254vw,46px);line-height:1.1;letter-spacing:-.01em}
+h3{font-weight:500;font-size:clamp(19px,.95rem + .8vw,28px);line-height:1.2}
+.eyebrow{font-size:14px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:500}
+section{padding-top:clamp(48px,6vw,96px)}
+.card{background:var(--card);border-radius:var(--r-xl);position:relative;overflow:hidden}
+.dark{background:var(--brand);color:#fff}.dark .eyebrow{color:var(--mut-dark)}
+.alt{background:var(--brand-alt);color:#fff}.deep{background:var(--brand-dark);color:#fff}
+/* герой */
+.hero{margin-top:16px;min-height:600px;display:flex;flex-direction:column;justify-content:space-between;border-radius:var(--r-xl);overflow:hidden;position:relative;color:#fff;background:#111 url(img/servis.webp) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.35) 35%,rgba(0,20,19,.9) 100%)}
+.bar{position:relative;margin:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px;padding:0 20px;border-radius:var(--r-md);background:var(--glass);border:1px solid var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.logo{font-weight:500;font-size:20.5px;letter-spacing:.01em;white-space:nowrap}
+.tag{font-size:14px;color:var(--mut-dark);white-space:nowrap}
+.hero .in{position:relative;padding:0 clamp(24px,4vw,56px) clamp(28px,4vw,56px);max-width:900px}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;margin-top:18px;color:rgba(255,255,255,.88)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:var(--r-sm);font-size:15px;font-weight:500;background:#fff;color:var(--ink-soft)}
+audio{height:44px;max-width:100%}
+/* цифры */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.kpi{padding:28px;min-height:230px;display:flex;flex-direction:column;border-radius:var(--r-xl)}
+.kpi b{font-weight:500;font-size:clamp(42px,4.6vw,60px);line-height:1;letter-spacing:-.02em}
+.kpi .t{font-size:18px;line-height:1.3;margin-top:14px}
+.kpi .s{font-size:14px;line-height:1.45;margin-top:auto;padding-top:22px;color:var(--mut)}
+.kpi.dark .s,.kpi.alt .s,.kpi.deep .s{color:var(--mut-dark)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.box{padding:clamp(24px,3.2vw,44px)}
+.box h3{margin-bottom:18px}
+ul.f{list-style:none}
+ul.f li{position:relative;padding-left:22px;color:var(--body)}
+.dark ul.f li,.alt ul.f li,.deep ul.f li{color:rgba(255,255,255,.88)}
+ul.f li+li{margin-top:12px}
+ul.f li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--brand)}
+.dark ul.f li::before,.alt ul.f li::before,.deep ul.f li::before{background:#fff}
+ul.f strong{font-weight:600;color:var(--ink)}
+.dark ul.f strong,.alt ul.f strong,.deep ul.f strong{color:#fff}
+.photo{min-height:360px;border-radius:var(--r-xl);background:#111 center/cover}
+table{width:100%;border-collapse:collapse}
+.nums td{padding:15px 0;border-bottom:1px solid var(--border);font-size:17px}
+.nums tr:last-child td{border-bottom:0}
+.nums td.v{text-align:right;white-space:nowrap;width:1%;padding-left:16px;color:var(--mut)}
+.nums td.v b{color:var(--ink);font-weight:600;margin-left:10px}
+.nums th{font-size:13px;color:var(--mut);font-weight:500;text-align:right;padding-bottom:8px;text-transform:uppercase;letter-spacing:.05em}
+.nums th:first-child{text-align:left}
+.pos td{padding:13px 0;border-bottom:1px solid var(--border);font-size:17px;vertical-align:middle}
+.pos tr:last-child td{border-bottom:0}
+.pos th{font-size:13px;color:var(--mut);font-weight:500;text-transform:uppercase;letter-spacing:.05em;padding-bottom:6px;text-align:center}
+.pos th:first-child{text-align:left}
+.pos td.n{text-align:center;width:84px}
+.pos td.n span{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--brand);color:var(--brand);font-weight:600;font-size:19px}
+.pos td.n span.one{background:var(--brand);color:#fff}
+.cmp{display:flex;gap:12px;margin-top:22px}
+.cmp div{flex:1;border-radius:var(--r-lg);padding:20px;background:var(--page)}
+.cmp div.on{background:var(--brand);color:#fff}
+.cmp b{display:block;font-weight:500;font-size:42px;line-height:1}
+.cmp span{font-size:14px;color:var(--mut)}
+.cmp div.on span{color:var(--mut-dark)}
+.note{font-size:15px;color:var(--mut);margin-top:18px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.plan .box{padding:28px;min-height:220px;display:flex;flex-direction:column;border-radius:var(--r-xl)}
+.plan .k{font-size:14px;color:var(--mut);font-weight:500}
+.plan .dark .k,.plan .alt .k,.plan .deep .k{color:var(--mut-dark)}
+.plan h3{font-size:21px;margin:14px 0 10px}
+.plan p{font-size:16px;line-height:1.5;color:var(--body)}
+.plan .dark p,.plan .alt p,.plan .deep p{color:rgba(255,255,255,.85)}
+footer{margin-top:clamp(56px,7vw,104px);border-top:1px solid #c0c0c0;padding:26px 0 40px;color:#7a7a7a;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:1060px){.kpis{grid-template-columns:1fr 1fr}.plan{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.two{grid-template-columns:1fr}.hero{min-height:560px}.tag{display:none}.photo{min-height:280px}body{font-size:16px}}
+@media (max-width:480px){.kpis{grid-template-columns:1fr}.plan{grid-template-columns:1fr}.kpi{min-height:190px}.bar{margin:14px}.cmp b{font-size:34px}.pos td.n{width:58px}.pos td.n span{width:40px;height:40px;font-size:17px}.nums td{font-size:16px}}
+</style>
+</head>
+<body>
+<main class="w">
+
+<div class="hero">
+  <div class="bar"><span class="logo">EV SERVICE</span><span class="tag">Итоги поиска · 22.11–21.12.2026</span></div>
+  <div class="in">
+    <div class="eyebrow" style="color:var(--mut-dark)">evolutioncarservice.ru · декабрь 2026</div>
+    <h1 style="margin-top:12px">Яндекс начал приводить клиентов, людей из поиска на 16&nbsp;% больше</h1>
+    <p class="lead">Людей из Яндекса в 4,6 раза больше, в его поиске 304 страницы сайта вместо 23, и с него впервые пошли звонки, сообщения и заявки. В Google сайт показывают на 36&nbsp;% чаще, статьи блога собрали на 79&nbsp;% больше переходов.</p>
+    <div class="listen">
+      <span class="btn">Послушать итог за минуту</span>
+      <audio controls preload="none" src="itog.mp3"></audio>
+    </div>
+  </div>
+</div>
+
+<div class="kpis">
+  <div class="kpi dark"><b>+16&nbsp;%</b><div class="t">людей из поиска</div><div class="s">733 вместо 631 за месяц</div></div>
+  <div class="kpi card"><b>×4,6</b><div class="t">людей из Яндекса</div><div class="s">148 вместо 32</div></div>
+  <div class="kpi alt"><b>304</b><div class="t">страницы сайта в поиске Яндекса</div><div class="s">было 23 – сайт находят по большему числу запросов</div></div>
+  <div class="kpi card"><b>22</b><div class="t">обращения с Яндекса</div><div class="s">10 звонков, 7 сообщений, 5 заявок – месяц назад Яндекс их почти не приводил</div></div>
+</div>
+
+<section>
+  <div class="eyebrow">Месяц в цифрах</div>
+  <h2 style="margin-top:10px">Больше людей из поиска, сайт виден чаще</h2>
+  <div class="two">
+    <div class="card box">
+      <table class="nums">
+        <tr><th></th><th>Было → стало</th></tr>
+        <tr><td>Люди из поиска</td><td class="v">631<b>733</b></td></tr>
+        <tr><td>Люди из Яндекса</td><td class="v">32<b>148</b></td></tr>
+        <tr><td>Страниц сайта в поиске Яндекса</td><td class="v">23<b>304</b></td></tr>
+        <tr><td>Показы сайта в Google</td><td class="v">25 585<b>34 792</b></td></tr>
+        <tr><td>Переходы из Google на статьи блога</td><td class="v">257<b>461</b></td></tr>
+        <tr><td>Переходы из Google на сигнализации</td><td class="v">126<b>163</b></td></tr>
+      </table>
+    </div>
+    <div class="photo" style="background-image:url(img/rusifikaciya.webp)"></div>
+  </div>
+</section>
+
+<section>
+  <div class="two" style="margin-top:0">
+    <div class="card box dark">
+      <div class="eyebrow">Яндекс</div>
+      <h2 style="margin:10px 0 24px">Яндекс начал приводить клиентов</h2>
+      <ul class="f">
+        <li>Людей из Яндекса – 148 вместо 32, <strong>в 4,6 раза больше</strong>.</li>
+        <li>С Яндекса пришли <strong>22 обращения</strong>: 10 звонков, 7 сообщений в мессенджеры, 5 заявок.</li>
+        <li>В поиске Яндекса <strong>304 страницы</strong> сайта вместо 23.</li>
+        <li>С 12 декабря сайт показывают около 440 раз в день вместо 15–20.</li>
+      </ul>
+    </div>
+    <div class="card box">
+      <div class="eyebrow">Google</div>
+      <h2 style="margin:10px 0 24px">Google показывает сайт чаще</h2>
+      <ul class="f">
+        <li>Показов в Google на <strong>36&nbsp;%</strong> больше: 34 792 вместо 25 585.</li>
+        <li>Переходов из Google – 1 107 за месяц.</li>
+        <li>Средняя позиция поднялась с 7,6 до 7,0.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Места в выдаче</div>
+  <h2 style="margin-top:10px">Сайт в первой тройке по важным запросам</h2>
+  <div class="two">
+    <div class="card box">
+      <table class="pos">
+        <tr><th>Запрос</th><th>Яндекс</th><th>Google</th></tr>
+        <tr><td>сервис китайских электромобилей Новосибирск</td><td class="n"><span class="one">1</span></td><td class="n"><span>2</span></td></tr>
+        <tr><td>русификация Хонда Степвагон</td><td class="n"><span>2</span></td><td class="n"><span class="one">1</span></td></tr>
+        <tr><td>Mercedes E-Class L русификация</td><td class="n"><span>2</span></td><td class="n"><span class="one">1</span></td></tr>
+        <tr><td>русификация Honda Odyssey</td><td class="n"><span class="one">1</span></td><td class="n"><span class="one">1</span></td></tr>
+        <tr><td>русификация Subaru Outback</td><td class="n"><span class="one">1</span></td><td class="n"><span>2</span></td></tr>
+        <tr><td>сервис AITO Новосибирск</td><td class="n"><span class="one">1</span></td><td class="n"><span>2</span></td></tr>
+        <tr><td>сигнализация на Хонду Новосибирск</td><td class="n"><span>3</span></td><td class="n"><span class="one">1</span></td></tr>
+      </table>
+    </div>
+    <div class="card box deep">
+      <h3>Из 125 проверенных запросов</h3>
+      <div class="cmp">
+        <div class="on"><b>28</b><span>в первой тройке Яндекса</span></div>
+        <div class="on" style="background:var(--brand-alt)"><b>25</b><span>в первой тройке Google</span></div>
+      </div>
+      <ul class="f" style="margin-top:24px">
+        <li>«Сервис китайских электромобилей Новосибирск» в Google поднялся <strong>с 22-го места на 2-е</strong>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two" style="margin-top:0">
+    <div class="card box">
+      <div class="eyebrow">Блог</div>
+      <h2 style="margin:10px 0 8px">Блог приводит всё больше людей</h2>
+      <div class="cmp">
+        <div><b>257</b><span>переходов из Google, прошлый месяц</span></div>
+        <div class="on"><b>461</b><span>переходов из Google, декабрь</span></div>
+      </div>
+      <ul class="f" style="margin-top:22px">
+        <li>«Nissan e-Power – что это»: <strong>55 переходов</strong> вместо 6, статья на 3-м месте в Google.</li>
+        <li>«Приложение Changan в России» – 94 перехода за месяц.</li>
+      </ul>
+    </div>
+    <div class="card box alt">
+      <div class="eyebrow" style="color:var(--mut-dark)">Сигнализации</div>
+      <h2 style="margin:10px 0 24px">Сигнализации растут</h2>
+      <ul class="f">
+        <li>Переходов из Google на страницы сигнализаций – 163 вместо 126, <strong>+29&nbsp;%</strong>.</li>
+        <li>Раздел сигнализаций в Google поднялся <strong>с 16-го места на 8-е</strong> – на первую страницу.</li>
+        <li>За месяц вышло <strong>109 новых страниц</strong>: 17 статей о китайских гибридах и электромобилях и 92 страницы сигнализаций по маркам и моделям.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">План</div>
+  <h2 style="margin-top:10px">Что делаем в январе</h2>
+  <div class="plan">
+    <div class="box dark"><div class="k">01</div><h3>Русификация в Google</h3><p>Усилим страницы Volkswagen Tayron, ZEEKR 9X, Geely Monjaro, Toyota Yaris Cross и Roomy, чтобы их чаще находили в Google.</p></div>
+    <div class="box card"><div class="k">02</div><h3>Из статьи – к услуге</h3><p>В самых читаемых статьях блога – переход на русификацию, сигнализацию и ТО на первом экране.</p></div>
+    <div class="box alt"><div class="k">03</div><h3>Страницы под запросы</h3><p>Дополним страницы под запросы, по которым Яндекс их уже показывает. Первая – Honda Stepwgn.</p></div>
+    <div class="box card"><div class="k">04</div><h3>Заголовки в выдаче</h3><p>Changan, сигнализация Honda Fit, GWM Split, Toyota RAV4 – чтобы по показам чаще переходили на сайт.</p></div>
+    <div class="box deep"><div class="k">05</div><h3>Короче форма заявки</h3><p>Телефон первым, имя – по желанию.</p></div>
+    <div class="box card"><div class="k">06</div><h3>Точный учёт обращений</h3><p>У каждой заявки – источник, откуда пришёл клиент.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="photo" style="background-image:url(img/diagnostika.webp);min-height:320px"></div>
+</section>
+
+</main>
+
+<footer><div class="w">
+  <span>Сравнение: 22.11–21.12.2026 против предыдущих 30 дней. Данные – Яндекс Метрика, Яндекс Вебмастер, Google.</span>
+  <span>Подготовила студия Дефорд</span>
+</div></footer>
+</body>
+</html>
