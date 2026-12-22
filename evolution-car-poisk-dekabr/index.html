@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Evolution Car – итоги поиска за декабрь</title>
+<style>
+@font-face{font-family:'Golos Text';font-weight:400;font-display:swap;src:url(fonts/golos-text-400-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:400;font-display:swap;src:url(fonts/golos-text-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Golos Text';font-weight:500;font-display:swap;src:url(fonts/golos-text-500-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:500;font-display:swap;src:url(fonts/golos-text-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Golos Text';font-weight:600;font-display:swap;src:url(fonts/golos-text-600-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:600;font-display:swap;src:url(fonts/golos-text-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Inter';font-weight:500 700;font-display:swap;src:url(fonts/inter-500700-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-weight:500 700;font-display:swap;src:url(fonts/inter-500700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--bg:#00040c;--bg2:#02050b;--s1:#080b11;--s2:#11151d;--line:#1e232a;--line2:#2b3239;--tx:#fff;--tx2:#c9c9c6;--tx3:#989791;
+--ac:#ff5102;--ac-h:#e84800;--ac-soft:rgba(255,81,2,.14);--r:16px;--rb:8px;--gut:clamp(16px,.3rem + 2.2vw,60px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color-scheme:dark}
+body{font-family:'Golos Text',system-ui,sans-serif;color:var(--tx);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.w{max-width:calc(1320px + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:'Inter',-apple-system,'Segoe UI',Arial,sans-serif;font-weight:620;letter-spacing:-.05em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(36px,1.1rem + 4.9vw,64px)}
+h2{font-size:clamp(28px,.95rem + 3.4vw,44px)}
+h3{font-size:clamp(20px,1.05rem + .85vw,26px);letter-spacing:-.03em;line-height:1.15}
+.kick{font-size:15px;color:var(--tx3)}
+.kick::before{content:"[ "}.kick::after{content:" ]"}
+/* шапка-капсула как на сайте */
+.hdr{position:sticky;top:0;z-index:5;padding:16px 0}
+.hdr .bar{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 24px;border-radius:1000px;background:rgba(16,20,28,.82);backdrop-filter:blur(14px);border:1px solid var(--line)}
+.hdr img{height:18px;width:auto;display:block;margin-right:auto}
+.hdr .tag{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:10px;border:1px solid var(--line2);font-size:14px;font-weight:600;white-space:nowrap}
+/* первый экран */
+.hero{position:relative;border-radius:var(--r);overflow:hidden;min-height:600px;display:flex;align-items:flex-end;background:#05080f url(img/hero.webp) center 30%/cover;margin-top:8px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,4,12,.1) 0%,rgba(0,4,12,.55) 50%,rgba(0,4,12,.96) 100%)}
+.hero .in{position:relative;padding:clamp(24px,4vw,56px);max-width:900px}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:var(--tx2);margin-top:18px}
+.hero .row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 26px;border-radius:var(--rb);background:var(--ac);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+audio{height:46px;max-width:100%;border-radius:var(--rb)}
+section{padding-top:clamp(56px,1.8rem + 6vw,112px)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;align-items:end;margin-bottom:32px}
+.head h2{margin-top:0}
+/* полоса цифр */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.num{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px 24px;position:relative;min-height:220px;display:flex;flex-direction:column}
+.num::before{content:"";position:absolute;left:24px;top:0;width:40px;height:2px;background:var(--ac)}
+.num b{font-family:'Inter',sans-serif;font-weight:620;letter-spacing:-.05em;font-size:clamp(44px,4.6vw,64px);line-height:1}
+.num b em{font-style:normal;color:var(--ac)}
+.num .t{font-size:17px;margin-top:14px;line-height:1.3}
+.num .s{font-size:14px;color:var(--tx3);margin-top:auto;padding-top:20px}
+/* таблица месяца */
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,40px)}
+.card h3{margin-bottom:18px}
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;font-weight:500;color:var(--tx3);text-align:right;padding:0 0 12px 12px}
+th:first-child{text-align:left;padding-left:0}
+td{padding:14px 0 14px 12px;border-top:1px solid var(--line);font-size:17px;text-align:right;white-space:nowrap}
+td:first-child{text-align:left;padding-left:0;white-space:normal}
+td.was{color:var(--tx3)}
+td.now{font-weight:600}
+tr.sub td:first-child{color:var(--tx2);padding-left:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ul.f{list-style:none}
+ul.f li{position:relative;padding-left:22px;font-size:17px;line-height:1.5;color:var(--tx2)}
+ul.f li+li{margin-top:12px}
+ul.f li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--ac)}
+ul.f strong{color:var(--tx);font-weight:600}
+.photo{border-radius:var(--r);min-height:380px;background:#05080f center/cover;border:1px solid var(--line)}
+.accent{background:var(--ac);border-color:var(--ac)}
+.accent ul.f li{color:#fff}.accent ul.f li::before{background:#fff}
+.accent .kick{color:rgba(255,255,255,.8)}
+.big{display:flex;gap:12px;margin:22px 0}
+.big div{flex:1;border-radius:12px;padding:18px;background:var(--s2);border:1px solid var(--line2)}
+.big b{display:block;font-family:'Inter',sans-serif;font-weight:620;letter-spacing:-.04em;font-size:40px;line-height:1}
+.big span{font-size:14px;color:var(--tx3)}
+.big .on{background:var(--ac-soft);border-color:rgba(255,81,2,.4)}
+.big .on b{color:var(--ac)}
+td.pos{width:64px}
+td.pos span{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line2);font-family:'Inter',sans-serif;font-weight:620;font-size:20px}
+td.pos span.g{background:var(--ac);border-color:var(--ac)}
+.plan{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.plan .card{padding:24px;display:flex;flex-direction:column;min-height:250px}
+.plan .k{font-family:'Inter',sans-serif;font-weight:620;font-size:15px;color:var(--ac)}
+.plan h3{font-size:20px;margin:14px 0 10px}
+.plan p{font-size:15px;line-height:1.5;color:var(--tx2)}
+footer{margin-top:clamp(56px,1.8rem + 6vw,112px);border-top:1px solid var(--line);padding:28px 0 40px;color:var(--tx3);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:1100px){.nums{grid-template-columns:1fr 1fr}.plan{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.two,.head{grid-template-columns:1fr}.hero{min-height:540px}.hdr .tag{display:none}.photo{min-height:300px}body{font-size:16px}}
+@media (max-width:480px){.nums,.plan{grid-template-columns:1fr}.num{min-height:180px}.big b{font-size:32px}td{font-size:15px}.hero{min-height:560px}}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="w"><div class="bar">
+  <img src="img/logo.webp" alt="Evolution Car" width="939" height="48">
+  <span class="tag">Итоги поиска · 22.11–21.12.2026</span>
+</div></div></header>
+
+<main class="w">
+
+<div class="hero"><div class="in">
+  <div class="kick">evolutioncar.by · декабрь 2026</div>
+  <h1 style="margin-top:14px">Из поиска пришло в три раза больше людей</h1>
+  <p class="lead">4 671 переход вместо 1 531. Google показывает сайт в 3,4 раза чаще, статьи блога привели почти в 7 раз больше людей, а поиск дал почти половину всех заявок сайта.</p>
+  <div class="row">
+    <span class="btn">Итог за минуту</span>
+    <audio controls preload="none" src="itog.mp3"></audio>
+  </div>
+</div></div>
+
+<div class="nums">
+  <div class="num"><b>×3</b><div class="t">переходов из поиска</div><div class="s">4 671 вместо 1 531</div></div>
+  <div class="num"><b>71</b><div class="t">заявка с поиска за месяц</div><div class="s">почти половина всех заявок сайта</div></div>
+  <div class="num"><b>68</b><div class="t">запросов в первой десятке Google</div><div class="s">из 120 отслеживаемых, было 31</div></div>
+  <div class="num"><b>134</b><div class="t">новые страницы</div><div class="s">62 статьи и 69 карточек моделей</div></div>
+</div>
+
+<section>
+  <div class="head">
+    <div><div class="kick">Месяц в цифрах</div></div>
+    <h2>Рост по всем главным показателям</h2>
+  </div>
+  <div class="card">
+    <table>
+      <tr><th></th><th>Было</th><th>Стало</th></tr>
+      <tr><td>Переходы из поиска</td><td class="was">1 531</td><td class="now">4 671</td></tr>
+      <tr class="sub"><td>из Google</td><td class="was">1 370</td><td class="now">4 416</td></tr>
+      <tr class="sub"><td>из Яндекса</td><td class="was">161</td><td class="now">255</td></tr>
+      <tr><td>Показы сайта в Google</td><td class="was">72 270</td><td class="now">246 815</td></tr>
+      <tr><td>Переходы из Google на статьи блога</td><td class="was">461</td><td class="now">3 092</td></tr>
+      <tr><td>Запросов в первой десятке Google (из 120)</td><td class="was">31</td><td class="now">68</td></tr>
+      <tr><td>Страниц сайта в поиске Яндекса</td><td class="was">469</td><td class="now">530</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="two">
+    <div class="card">
+      <div class="kick">Люди</div>
+      <h3 style="margin-top:12px">Из поиска – в три раза больше людей</h3>
+      <div class="big">
+        <div><b>1 531</b><span>месяц назад</span></div>
+        <div class="on"><b>4 671</b><span>декабрь</span></div>
+      </div>
+      <ul class="f">
+        <li>Из Google – <strong>4 416</strong> вместо 1 370, из Яндекса – 255 вместо 161 (<strong>+58&nbsp;%</strong>).</li>
+        <li><strong>86&nbsp;%</strong> переходов из Google – по запросам о машинах, растаможке и пригоне, а не по названию компании. Поиск приводит новых людей.</li>
+      </ul>
+    </div>
+    <div class="card accent">
+      <div class="kick">Обращения</div>
+      <h3 style="margin:12px 0 22px">Поиск приносит обращения</h3>
+      <ul class="f">
+        <li><strong>71 заявка</strong> с поиска за месяц – почти половина всех заявок сайта.</li>
+        <li>Ещё <strong>71 нажатие</strong> на номер телефона и <strong>51 переход</strong> в мессенджеры.</li>
+        <li>Яндекс тоже начал приводить заявки.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="head">
+    <div><div class="kick">Google</div></div>
+    <h2>Сайт показывают чаще и выше</h2>
+  </div>
+  <div class="two">
+    <div class="card">
+      <ul class="f">
+        <li>Показов в Google – <strong>246 815</strong> вместо 72 270, в 3,4 раза больше.</li>
+        <li>Средняя позиция поднялась с 9,0 до <strong>7,1</strong>.</li>
+        <li>Из 120 отслеживаемых запросов в первой десятке Google – <strong>68</strong> вместо 31, в первой тройке – <strong>29</strong>.</li>
+      </ul>
+      <div class="photo" style="background-image:url(img/salon.webp);margin-top:28px;min-height:300px"></div>
+    </div>
+    <div class="card">
+      <h3>Места в Google</h3>
+      <table>
+        <tr><td>ли 9 характеристики</td><td class="pos"><span class="g">1</span></td></tr>
+        <tr><td>линк энд ко 08</td><td class="pos"><span class="g">1</span></td></tr>
+        <tr><td>lynk co 09</td><td class="pos"><span class="g">1</span></td></tr>
+        <tr><td>джили радар</td><td class="pos"><span class="g">1</span></td></tr>
+        <tr><td>denza d9 купить минск</td><td class="pos"><span>2</span></td></tr>
+        <tr><td>denza z9 gt цена</td><td class="pos"><span>2</span></td></tr>
+        <tr><td>zeekr 009 характеристики</td><td class="pos"><span>2</span></td></tr>
+        <tr><td>byd qin plus ev характеристики</td><td class="pos"><span>2</span></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two">
+    <div class="card">
+      <div class="kick">Блог</div>
+      <h3 style="margin:12px 0 22px">Статьи приводят почти в 7 раз больше людей</h3>
+      <div class="big">
+        <div><b>461</b><span>месяц назад</span></div>
+        <div class="on"><b>3 092</b><span>переходов из Google</span></div>
+      </div>
+      <ul class="f">
+        <li>Статья о Geely Monjaro – <strong>472</strong> перехода вместо 87.</li>
+        <li>«Растаможка авто в Беларуси» – <strong>258</strong> вместо 39, «Масло для Geely» – <strong>199</strong> вместо 39.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kick">Новые страницы</div>
+      <h3 style="margin:12px 0 22px">134 новые страницы за месяц</h3>
+      <ul class="f">
+        <li><strong>62 статьи</strong> о моделях и пригоне, <strong>69 карточек</strong> моделей в каталоге, калькулятор растаможки, раздел о привозе в Россию и ответы на частые вопросы.</li>
+        <li>Новые статьи о моделях за две-три недели дали <strong>19&nbsp;%</strong> всех переходов из Google. Лучшие – Geely Boyue L, Geely Galaxy E5, Deepal S07.</li>
+        <li>В поиске Яндекса <strong>530 страниц</strong> сайта – на 61 больше, чем месяц назад.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="photo" style="background-image:url(img/servis.webp);margin-top:12px;min-height:360px;background-position:center 40%"></div>
+</section>
+
+<section>
+  <div class="head">
+    <div><div class="kick">План</div></div>
+    <h2>Что делаем в январе</h2>
+  </div>
+  <div class="plan">
+    <div class="card"><div class="k">01</div><h3>Из статьи – к машине</h3><p>В статьях о моделях – карточка этой модели с ценой и кнопкой расчёта: статьи уже приводят больше половины людей из поиска.</p></div>
+    <div class="card"><div class="k">02</div><h3>Заголовки в выдаче</h3><p>Для 10 страниц, которые Google показывает чаще всего: растаможка, утильсбор, привоз из Кореи, зарядка электромобиля.</p></div>
+    <div class="card"><div class="k">03</div><h3>Li Auto L9</h3><p>Одна сильная страница вместо двух, чтобы подняться по запросу «lixiang l9».</p></div>
+    <div class="card"><div class="k">04</div><h3>Яндекс</h3><p>Обновим карту сайта, укажем регион – Минск, отправим на проверку новые страницы о привозе в Россию и калькулятор.</p></div>
+    <div class="card accent"><div class="k" style="color:#fff">05</div><h3>Точный учёт заявок</h3><p style="color:#fff">Калькулятор, карточка модели и акция – отдельно, чтобы видеть, какие страницы продают.</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="w">
+  <span>Сравнение: 22.11–21.12.2026 против предыдущих 30 дней (Google Search Console – 21.11–20.12, места в Google – 09.11 и 22.12). Данные – Яндекс Метрика, Яндекс Вебмастер, Google.</span>
+  <span>Подготовила студия Дефорд</span>
+</div></footer>
+</body>
+</html>
