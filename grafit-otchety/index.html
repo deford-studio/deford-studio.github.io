@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GRAFIT – как мы отчитываемся о продвижении</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#eceef2;--card:#fff;--ink:#1e1e1e;--ink2:#282828;--mut:#6c6f76;--ln:#e3e5ea;--or:#fc8535;--or2:#e5751f;--orl:#fff2e9;--r:16px;--gut:clamp(16px,4vw,50px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:calc(1340px + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
+h1{font:700 clamp(34px,5.2vw,64px)/1.05 'Inter',sans-serif;letter-spacing:-.035em}
+h2{font:700 clamp(28px,3.6vw,46px)/1.1 'Inter',sans-serif;letter-spacing:-.03em;max-width:860px}
+h3{font:600 clamp(19px,1.8vw,23px)/1.25 'Inter',sans-serif;letter-spacing:-.015em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--mut);margin-bottom:14px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or)}
+.sec{padding-top:clamp(64px,8vw,112px)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut);max-width:760px;margin-top:16px}
+.card{background:var(--card);border-radius:var(--r)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:0 0 24px 24px;color:#fff;background:#111}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 22% 55%,rgba(0,0,0,.88) 0%,rgba(0,0,0,.35) 60%,rgba(0,0,0,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;min-height:min(760px,92vh);display:flex;flex-direction:column;justify-content:space-between;padding-top:20px;padding-bottom:clamp(28px,5vw,64px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px;padding:0 20px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(3px)}
+.bar img{height:18px;width:auto}
+.pill{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:24px;border:1px solid rgba(255,255,255,.3);font-size:14px;font-weight:500;color:#fff;white-space:nowrap}
+.hero .in{max-width:780px;margin-top:60px}
+.hero .eyebrow{color:rgba(255,255,255,.75)}
+.hero .lead{color:rgba(255,255,255,.82)}
+.listen{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 18px;max-width:560px}
+.listen b{font-weight:600;font-size:15px}
+.listen audio{width:100%;height:44px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px;max-width:880px}
+.kpis div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px 18px}
+.kpis b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:700;letter-spacing:-.03em;color:var(--or)}
+.kpis span{font-size:14px;color:rgba(255,255,255,.78)}
+
+/* rhythm */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+.rh{padding:28px;display:flex;flex-direction:column;gap:14px;min-height:340px}
+.rh .when{display:inline-flex;align-self:flex-start;padding:6px 12px;border-radius:20px;background:var(--orl);color:var(--or2);font-size:14px;font-weight:600}
+.rh .big{font-size:clamp(30px,3vw,40px);font-weight:700;letter-spacing:-.035em;line-height:1}
+.rh ul{list-style:none;display:grid;gap:8px;font-size:16px}
+.rh li{padding-left:22px;position:relative}
+.rh li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--or)}
+.rh .q{margin-top:auto;padding-top:14px;border-top:1px solid var(--ln);font-size:15px;color:var(--mut)}
+.rh .q b{color:var(--ink)}
+
+/* ladder */
+.lad{margin-top:32px;display:grid;gap:10px}
+.lad .r{display:grid;grid-template-columns:200px 1fr auto;align-items:center;gap:20px;padding:22px 26px}
+.lad .r:nth-child(2){margin-left:4%}.lad .r:nth-child(3){margin-left:8%}.lad .r:nth-child(4){margin-left:12%}
+.lad .lvl{font-size:22px;font-weight:700;letter-spacing:-.02em}
+.lad .lvl small{display:block;font-size:13px;font-weight:500;color:var(--mut);letter-spacing:0}
+.lad .ex{font-size:15px;color:var(--mut)}
+.lad .ex b{color:var(--ink);font-weight:600}
+.lad .chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px;background:var(--bg);white-space:nowrap}
+.note{margin-top:14px;font-size:15px;color:var(--mut)}
+
+/* mockups */
+.mk{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.mock{padding:26px;display:flex;flex-direction:column;gap:12px}
+.mock .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mock .lbl{font-size:13px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.mock .ex{font-size:12px;color:var(--mut);border:1px dashed var(--ln);border-radius:20px;padding:3px 10px}
+.mock .vw{font-size:19px;font-weight:700;letter-spacing:-.02em;line-height:1.3;padding:16px;border-radius:12px;background:var(--orl)}
+.mock .play{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut)}
+.mock .play i{width:34px;height:34px;border-radius:50%;background:var(--or);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+.mock .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.mock .kp{border:1px solid var(--ln);border-radius:12px;padding:12px}
+.mock .kp b{display:block;font-size:24px;font-weight:700;letter-spacing:-.03em}
+.mock .kp span{font-size:13px;color:var(--mut)}
+.mock .kp em{font-style:normal;font-size:13px;font-weight:600;color:#1f9d55}
+.mock .blk{border:1px solid var(--ln);border-radius:12px;padding:12px 14px;font-size:15px}
+.mock .blk h4{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.mock .blk ul{list-style:none;display:grid;gap:5px}
+.mock .blk li::before{content:"✓ ";color:var(--or);font-weight:700}
+.mock .blk.plan{border-color:var(--or)}
+.mock .blk.plan li::before{content:"→ "}
+
+/* pyramid */
+.pyr{margin-top:32px;display:grid;gap:8px;justify-items:center}
+.pyr .p{padding:20px 24px;text-align:center;border-radius:14px;background:var(--card)}
+.pyr .p b{display:block;font-size:20px;font-weight:700;letter-spacing:-.02em}
+.pyr .p span{font-size:15px;color:var(--mut)}
+.pyr .p1{width:46%;background:var(--or);color:#fff}.pyr .p1 span{color:rgba(255,255,255,.85)}
+.pyr .p2{width:62%}.pyr .p3{width:80%}.pyr .p4{width:100%;background:transparent;border:1px dashed #c9ccd3}
+
+/* cycle */
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px;counter-reset:c}
+.cyc .s{padding:24px;position:relative;min-height:230px}
+.cyc .s::before{counter-increment:c;content:"0" counter(c);display:block;font-size:14px;font-weight:700;color:var(--or);margin-bottom:40px}
+.cyc .s p{font-size:15px;color:var(--mut);margin-top:8px}
+.cyc .s:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:22px;width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-size:13px;z-index:2}
+.loop{margin-top:12px;padding:16px 22px;border-radius:12px;background:var(--orl);color:var(--or2);font-weight:600;font-size:15px}
+
+/* sources */
+.src{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.src span{background:var(--card);border-radius:30px;padding:12px 20px;font-weight:500;font-size:15px}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+.tl .t{padding:26px;border-top:5px solid var(--ln)}
+.tl .t:nth-child(2){border-top-color:#f7b98b}.tl .t:nth-child(3){border-top-color:var(--or)}
+.tl .t .m{font-size:14px;font-weight:600;color:var(--mut)}
+.tl .t h3{margin:8px 0}
+.tl .t p{font-size:15px;color:var(--mut)}
+.wide{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;margin-top:12px}
+.wide .card{padding:28px}
+.wide p{font-size:16px;color:var(--mut);margin-top:8px}
+.wide img{border-radius:12px;height:100%;object-fit:cover}
+
+/* delivery */
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+.dl .card{padding:26px}
+.dl .ic{width:48px;height:48px;border-radius:12px;background:var(--orl);display:grid;place-items:center;font-size:22px;margin-bottom:18px}
+.dl p{font-size:15px;color:var(--mut);margin-top:6px}
+
+/* faq */
+.faq{margin-top:28px;display:grid;gap:10px}
+.faq details{background:var(--card);border-radius:14px;padding:20px 24px}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--or);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:var(--mut);font-size:16px}
+
+footer{margin-top:clamp(64px,8vw,110px);padding:34px 0 48px;border-top:1px solid #d9dce2;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:16px}
+
+@media(max-width:1000px){.g3,.tl,.dl{grid-template-columns:1fr}.cyc{grid-template-columns:1fr 1fr}.cyc .s:nth-child(2)::after{display:none}.mk,.wide{grid-template-columns:1fr}.rh{min-height:0}}
+@media(max-width:640px){
+.kpis{grid-template-columns:1fr}.pill{display:none}
+.lad .r{grid-template-columns:1fr;gap:6px;margin-left:0!important}
+.pyr .p1,.pyr .p2,.pyr .p3{width:100%}
+.cyc{grid-template-columns:1fr}.cyc .s::after{display:none}.cyc .s{min-height:0}.cyc .s::before{margin-bottom:14px}
+.hero .in{margin-top:40px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<picture><source media="(max-width:640px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="" fetchpriority="high"></picture>
+<div class="wrap">
+<div class="bar"><img src="img/logo.svg" alt="GRAFIT"><span class="pill">Отчётность по продвижению</span></div>
+<div class="in">
+<div class="eyebrow">Как мы работаем и отчитываемся</div>
+<h1>Каждую неделю вы знаете, что сделано. Каждый месяц – что это дало.</h1>
+<p class="lead">Короткий отчёт с планом раз в неделю, итоги в заявках и план раз в месяц, сверка с целью раз в квартал. Всё по одному порядку, с голосовым итогом на минуту.</p>
+<div class="listen"><b>Послушать за минуту</b><audio controls preload="none" src="itog.mp3"></audio></div>
+</div>
+<div class="kpis">
+<div><b>Неделя</b><span>что сделали и план на неделю</span></div>
+<div><b>Месяц</b><span>заявки, люди из поиска, план на месяц</span></div>
+<div><b>Квартал</b><span>итог против цели и новая цель</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Ритм</div>
+<h2>Три отчёта – и каждый отвечает на свой вопрос</h2>
+<p class="lead">Порядок блоков всегда один и тот же. Через месяц вы знаете, где смотреть главное, и тратите на отчёт одну-две минуты.</p>
+<div class="g3">
+<div class="card rh"><span class="when">Понедельник, 10:00</span><div class="big">Каждую неделю</div>
+<ul><li>Что вышло на сайте и в картах – со ссылками</li><li>Люди и заявки: эта неделя против прошлой</li><li>Что не получилось и как исправляем</li><li>План на эту неделю</li></ul>
+<div class="q">Читать: <b>1 минута</b><br>Вопрос: <b>«что сделано?»</b></div></div>
+<div class="card rh"><span class="when">Первые дни месяца</span><div class="big">Каждый месяц</div>
+<ul><li>Заявки и люди из поиска: месяц к месяцу</li><li>Какие страницы принесли клиентов</li><li>Места в выдаче, карты и нейросети</li><li>Сколько плана выполнено</li><li>План на следующий месяц</li></ul>
+<div class="q">Читать: <b>3 минуты</b><br>Вопрос: <b>«что это дало?»</b></div></div>
+<div class="card rh"><span class="when">Раз в 3 месяца</span><div class="big">Каждый квартал</div>
+<ul><li>Итог против цели квартала</li><li>Что сработало сильнее всего</li><li>Цели на следующий квартал</li></ul>
+<div class="q">Читать: <b>5 минут</b><br>Вопрос: <b>«идём ли мы в цель?»</b></div></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Куда идём</div>
+<h2>Цели ставим заранее – в цифрах и со сроком</h2>
+<p class="lead">Поэтому в конце месяца не нужно гадать, хорошо прошёл месяц или нет: видно, сколько процентов плана выполнено.</p>
+<div class="lad">
+<div class="card r"><div class="lvl">Квартал<small>главная цель</small></div><div class="ex">Например: <b>больше людей из поиска на 30&nbsp;%</b> к концу марта и <b>15 главных запросов</b> на первой странице</div><span class="chip">раз в 3 месяца</span></div>
+<div class="card r"><div class="lvl">Месяц<small>шаг к цели</small></div><div class="ex">Например: <b>20 новых страниц</b> под спрос по маркам и моделям и <b>вывести ремонт Zeekr</b> в первую десятку</div><span class="chip">раз в месяц</span></div>
+<div class="card r"><div class="lvl">Неделя<small>что выходит</small></div><div class="ex">Например: <b>5 страниц Zeekr</b>, публикация в картах, правка заголовков на услугах</div><span class="chip">каждый понедельник</span></div>
+<div class="card r"><div class="lvl">Отчёт<small>сверка</small></div><div class="ex"><b>Факт против плана</b>: что вышло, что дало, что правим в плане следующего периода</div><span class="chip">неделя · месяц · квартал</span></div>
+</div>
+<p class="note">Цифры в примерах условные. Цели под ваш сайт согласуем отдельно перед стартом квартала.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Как выглядит</div>
+<h2>Отчёт недели и отчёт месяца</h2>
+<p class="lead">Первая строка – главный вывод. Дальше 3–4 цифры, что сделали и план. Подробности и голосовой итог – там же.</p>
+<div class="mk">
+<div class="card mock">
+<div class="top"><span class="lbl">Отчёт недели</span><span class="ex">пример</span></div>
+<div class="vw">Людей из поиска на 18&nbsp;% больше, вышли 6 страниц под ремонт Zeekr и Li Auto</div>
+<div class="play"><i>▶</i>Голосовой итог – 1 минута</div>
+<div class="row">
+<div class="kp"><b>1 240</b><span>людей из поиска</span> <em>+18&nbsp;%</em></div>
+<div class="kp"><b>26</b><span>заявок</span> <em>+5</em></div>
+<div class="kp"><b>6</b><span>новых страниц</span></div>
+</div>
+<div class="blk"><h4>Что вышло</h4><ul><li>Страницы ремонта Zeekr 001, 7X и 9X</li><li>Публикация в Яндекс Картах о диагностике</li><li>Новые заголовки в выдаче у 12 услуг</li></ul></div>
+<div class="blk plan"><h4>План на неделю</h4><ul><li>Страницы обслуживания Li Auto L7 и L9</li><li>Статья о подготовке электромобиля к зиме</li></ul></div>
+</div>
+<div class="card mock">
+<div class="top"><span class="lbl">Отчёт месяца</span><span class="ex">пример</span></div>
+<div class="vw">Заявок с поиска на 40&nbsp;% больше, 15 запросов на первой странице Яндекса</div>
+<div class="play"><i>▶</i>Голосовой итог – 1 минута</div>
+<div class="row">
+<div class="kp"><b>+40&nbsp;%</b><span>заявок с поиска</span></div>
+<div class="kp"><b>5 300</b><span>людей из поиска</span></div>
+<div class="kp"><b>15</b><span>запросов в топ-10</span></div>
+<div class="kp"><b>92&nbsp;%</b><span>плана месяца</span></div>
+</div>
+<div class="blk"><h4>Что принесло клиентов</h4><ul><li>Страницы ремонта по маркам – половина заявок</li><li>Карточка в Яндекс Картах – звонки и маршруты</li></ul></div>
+<div class="blk plan"><h4>План на следующий месяц</h4><ul><li>20 страниц по моделям с самым большим спросом</li><li>Ответы на частые вопросы – для поиска и нейросетей</li><li>Усилить запись со страниц статей</li></ul></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">За чем следим</div>
+<h2>Начинаем всегда с заявок</h2>
+<p class="lead">Цифры не равны. Наверху то, ради чего всё делается, ниже – то, что к этому ведёт. Отчёт идёт сверху вниз.</p>
+<div class="pyr">
+<div class="p p1"><b>Заявки и звонки</b><span>ради этого всё и делается</span></div>
+<div class="p p2"><b>Люди из поиска и карт</b><span>особенно те, кто ещё не знал о GRAFIT</span></div>
+<div class="p p3"><b>Видимость</b><span>страницы в поиске, места в выдаче, карточка на картах, ответы нейросетей</span></div>
+<div class="p p4"><b>Работа</b><span>страницы, статьи, публикации – показываем, что каждая из них дала</span></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Как добиваемся результата</div>
+<h2>Каждая неделя – один оборот</h2>
+<p class="lead">Мы не делаем работу «на всякий случай». Каждое действие идёт от цифр и проверяется цифрами.</p>
+<div class="cyc">
+<div class="card s"><h3>Смотрим данные</h3><p>Что ищут клиенты, откуда приходят, на каких страницах уходят</p></div>
+<div class="card s"><h3>Находим, где теряются клиенты</h3><p>Спрос есть, а страницы нет. Страница есть, а заявок нет</p></div>
+<div class="card s"><h3>Делаем</h3><p>Страницы под спрос, статьи, карты, ответы для нейросетей</p></div>
+<div class="card s"><h3>Проверяем и правим план</h3><p>Что дало результат – усиливаем, что нет – меняем</p></div>
+</div>
+<div class="loop">↻ И снова: новый план недели строится на цифрах прошлой</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Откуда цифры</div>
+<h2>Из независимых систем – их можно проверить самим</h2>
+<p class="lead">Мы не рисуем цифры от руки. Всё берём из сервисов Яндекса и Google и из ваших заявок. Если цифру снять не удалось, так и пишем – без нулей вместо пропусков.</p>
+<div class="src"><span>Яндекс Метрика</span><span>Яндекс Вебмастер</span><span>Google Search Console</span><span>Заявки с сайта</span><span>Яндекс Карты</span><span>Места в выдаче</span><span>Ответы нейросетей</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Честно о сроках</div>
+<h2>Поиск растёт ступенями – и это нормально</h2>
+<p class="lead">Поисковикам нужно время, чтобы найти новые страницы и начать их показывать. Поэтому первые недели в отчётах больше работы, чем заявок, – а потом наоборот.</p>
+<div class="tl">
+<div class="card t"><div class="m">Месяц 1</div><h3>Основа</h3><p>Техника сайта, карты, первые страницы под спрос. В отчётах – что сделано и что поисковики уже увидели.</p></div>
+<div class="card t"><div class="m">Месяцы 2–3</div><h3>Страницы входят в поиск</h3><p>Растут показы и места в выдаче. Первые новые люди приходят на новые страницы.</p></div>
+<div class="card t"><div class="m">Месяц 4 и дальше</div><h3>Растут люди и заявки</h3><p>Страницы набирают силу, заявки с поиска растут каждый месяц. Цели квартала становятся смелее.</p></div>
+</div>
+<div class="wide">
+<div class="card"><h3>Почему места в выдаче – только в месячном отчёте</h3><p>За неделю места скачут: сегодня 5-е, завтра 9-е, послезавтра 4-е. Это нормальное поведение поисковиков, а не проблема. За месяц шум сглаживается и видна настоящая картина, поэтому в недельном отчёте мы показываем работу и заявки, а места – раз в месяц.</p><p>И всегда сравниваем с прошлым годом: зимой и летом спрос меняется сам, и мы отделяем сезон от результата работы.</p></div>
+<img src="img/diag.webp" alt="Диагностика автомобиля в GRAFIT" loading="lazy">
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Как вы получаете отчёт</div>
+<h2>Ссылка в Telegram – и голос на минуту</h2>
+<div class="dl">
+<div class="card"><div class="ic">✈</div><h3>Сообщение в Telegram</h3><p>Каждый понедельник в 10:00 – короткий вывод и ссылка на отчёт.</p></div>
+<div class="card"><div class="ic">▶</div><h3>Голосовой итог</h3><p>В каждом отчёте – минута голосом: главное можно послушать за рулём.</p></div>
+<div class="card"><div class="ic">?</div><h3>Вопросы – ответом</h3><p>Ответьте на сообщение – разберём на неделе и учтём в плане.</p></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Частые вопросы</div>
+<h2>Коротко о главном</h2>
+<div class="faq">
+<details><summary>Почему в первые недели мало заявок с поиска?</summary><p>Новые страницы поисковики находят и начинают показывать за несколько недель. В первый месяц растут показы и страницы в поиске, заявки догоняют со второго-третьего месяца. В каждом отчёте видно, на какой ступени мы сейчас.</p></details>
+<details><summary>Что будет, если план месяца не выполнен?</summary><p>Пишем честно: что не вышло, почему и как исправляем. Если отстаём от цели квартала – в отчёте месяца сразу предлагаем, как поправить план.</p></details>
+<details><summary>Можно ли посмотреть цифры самим?</summary><p>Да. Все цифры – из Яндекс Метрики, Вебмастера и Google Search Console. Доступы остаются у вас, мы только снимаем данные.</p></details>
+<details><summary>Почему растёт трафик, а заявок столько же?</summary><p>Значит, люди приходят, но не находят на странице, что им нужно, или не видят, как записаться. Такие страницы мы отмечаем в отчёте месяца и предлагаем, что поменять.</p></details>
+<details><summary>Что такое нейросети в отчёте?</summary><p>Всё больше людей спрашивают «где отремонтировать Zeekr» у Алисы и ChatGPT. Раз в месяц проверяем, называют ли они GRAFIT, и что делаем, чтобы называли чаще.</p></details>
+</div>
+</div></section>
+
+<footer><div class="wrap"><img src="img/logo-dark.svg" alt="GRAFIT"><span>Подготовлено для GRAFIT студией Дефорд · декабрь 2026</span></div></footer>
+
+</body>
+</html>
