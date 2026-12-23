@@ -140,7 +140,7 @@ footer img{height:16px}
 .kpis{grid-template-columns:1fr}.pill{display:none}
 .lad .r{grid-template-columns:1fr;gap:6px;margin-left:0!important}
 .pyr .p1,.pyr .p2,.pyr .p3{width:100%}
-.cyc{grid-template-columns:1fr}.cyc .s::after{display:none}.cyc .s{min-height:0}.cyc .s::before{margin-bottom:14px}
+.cyc{grid-template-columns:1fr}.cyc .s:not(:last-child)::after{content:"↓";display:grid;right:auto;left:50%;top:auto;bottom:-17px;transform:translateX(-50%)}.cyc .s{min-height:0}.cyc .s::before{margin-bottom:14px}
 .hero .in{margin-top:40px}
 }
 </style>
