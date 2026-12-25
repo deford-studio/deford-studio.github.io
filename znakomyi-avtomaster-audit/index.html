@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Знакомый автомастер – аудит сайта и спрос Петербурга</title>
+<meta name="description" content="Аудит сайта сети «Знакомый автомастер»: сколько раз в месяц ищут ваши услуги в Петербурге, что мешает сайту и как получать заявки из поиска и нейросетей.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+:root{
+  --bg:#eceef2;--card:#fff;--ink:#1e1e1e;--mute:rgba(40,40,40,.62);--line:rgba(40,40,40,.12);
+  --or:#fc8535;--or-soft:#fff2e9;--dark:#2a2c30;--ok:#2f7d4f;
+  --r:16px;--w:1340px;
+}
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#121315;--card:#1d1f23;--ink:#f1f1ef;--mute:rgba(235,235,232,.62);--line:rgba(255,255,255,.1);
+  --or-soft:#3a2a1e;--dark:#25272c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 50px}}
+h1,h2,h3{font-weight:400;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(32px,4.2vw,49px);max-width:900px;text-wrap:balance}
+h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.2}
+.tag{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:30px;font-size:14px;color:var(--mute);margin-bottom:18px}
+.lead{color:var(--mute);font-size:clamp(16px,1.5vw,18px);max-width:780px;margin-top:16px}
+.section{padding-top:clamp(70px,9vw,110px)}
+.head{margin-bottom:32px}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,34px)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:#fff;border:0;border-radius:8px;padding:19px 28px;font:500 15px/1 'Inter',sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(252,133,53,.35)}
+.btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3)}
+.btn.white{background:#fff;color:#282828}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.num{color:var(--or);font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;line-height:1;font-weight:400}
+.mute{color:var(--mute)}
+small,.note{font-size:13px;color:var(--mute)}
+.note{margin-top:16px;max-width:900px}
+
+/* шапка */
+.top{position:fixed;left:0;right:0;top:14px;z-index:50}
+.top .bar{max-width:var(--w);margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;
+  background:rgba(30,30,30,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:10px;width:calc(100% - 28px)}
+.top .logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+.top .logo img{height:18px;width:auto}
+.top .logo span{opacity:.55}
+.nav{display:none;gap:22px}
+.nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:14px;transition:color .3s}
+.nav a:hover{color:var(--or)}
+@media(min-width:1080px){.nav{display:flex}}
+.tema{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:17px;flex-shrink:0}
+
+/* первый экран */
+.hero{position:relative;overflow:hidden;color:#fff;background:#0d0d0d}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 22% 45%,rgba(0,0,0,.88) 0%,rgba(0,0,0,.35) 62%,rgba(0,0,0,.2) 100%),linear-gradient(0deg,rgba(0,0,0,.7),transparent 45%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:28px}
+.hero .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:18px}
+.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:880px;text-wrap:balance}
+.hero h1 b{font-weight:400;color:var(--or)}
+.hero p.sub{font-size:clamp(16px,1.5vw,19px);color:rgba(255,255,255,.78);max-width:640px;margin:22px 0 30px}
+.golos{margin-top:34px;max-width:560px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;backdrop-filter:blur(6px)}
+.golos div{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:8px}
+.golos audio{width:100%;height:40px}
+.feat{display:grid;grid-template-columns:1fr;gap:12px;margin-top:56px}
+@media(min-width:800px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px 24px;backdrop-filter:blur(4px)}
+.feat i{display:block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-bottom:34px}
+.feat b{display:block;font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.03em}
+.feat span{font-size:14px;color:rgba(255,255,255,.6)}
+
+/* главное */
+.ab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1fr}}
+.ab .card h3{margin:6px 0 12px}
+.ab .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or)}
+.ab ul{list-style:none;display:grid;gap:9px;margin-top:6px}
+.ab li{padding-left:22px;position:relative;color:var(--mute)}
+.ab li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--or)}
+.ab .dark{background:var(--dark);color:#fff}
+.ab .dark li{color:rgba(255,255,255,.72)}
+.ab .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:6px 0 10px}
+
+/* спрос */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.stats{grid-template-columns:repeat(6,1fr)}}
+.stat{background:var(--card);border-radius:var(--r);padding:24px}
+.stat .city{font-size:15px;margin-bottom:22px}
+.stat .num{font-size:clamp(30px,3vw,40px)}
+.stat small{display:block;margin-top:6px}
+.stat .lid{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.stat .lid b{color:var(--ink);font-weight:500}
+.tw{overflow-x:auto;margin-top:12px;border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.vyvod{margin-top:12px;background:var(--or-soft);border-radius:var(--r);padding:22px 26px;font-size:17px}
+
+/* как устроено */
+.split{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.split .photo{border-radius:var(--r);overflow:hidden;min-height:300px;background:#111}
+.split .photo img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:var(--bg);border-radius:6px;padding:9px 14px;font-size:14px}
+.domains{display:grid;gap:8px;margin-top:20px;font-size:15px}
+.domains div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.domains div:last-child{border-bottom:0}
+.domains code{font:500 14px/1.4 ui-monospace,Menlo,monospace;color:var(--or)}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#111}
+.shot img{width:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.duo{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+
+/* бренды */
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media(min-width:700px){.brands{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:1100px){.brands{grid-template-columns:repeat(9,1fr)}}
+.brands div{background:var(--card);border-radius:10px;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.brands img{height:34px;width:auto;object-fit:contain;opacity:.85}
+html[data-theme=dark] .brands img{filter:invert(1) brightness(1.4);opacity:.75}
+.brands .more{justify-content:center;color:var(--or);font-size:14px;text-align:center}
+
+/* нейросети */
+.ai{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.ai{grid-template-columns:1fr 1fr}}
+.ai .top1{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:14px 0 4px}
+.ai .top1 .num{font-size:clamp(44px,5vw,64px)}
+.ai .badge{display:inline-block;background:var(--or-soft);color:var(--or);border-radius:30px;padding:6px 14px;font-size:13px;font-weight:500;margin-bottom:6px}
+.bars{display:grid;gap:10px;margin-top:22px}
+.bars .cap2{font-size:13px;color:var(--mute);margin-bottom:2px}
+.bars .row{display:grid;grid-template-columns:132px 1fr 52px;align-items:center;gap:12px;font-size:14px}
+.bars .row span:first-child{color:var(--mute)}
+.bars .row.we span:first-child{color:var(--ink);font-weight:500}
+.bars .row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.bars .track{border-left:1px solid var(--line);height:16px}
+.bars .bar{height:100%;border-radius:0 4px 4px 0;background:#8a909c;min-width:2px}
+html[data-theme=dark] .bars .bar{background:#6a707b}
+.bars .row.we .bar,html[data-theme=dark] .bars .row.we .bar{background:var(--or)}
+.bars .row:hover .bar{filter:brightness(1.08)}
+.ns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ns span{background:var(--bg);border-radius:6px;padding:8px 12px;font-size:14px}
+.ns b{font-weight:500}
+.aeo{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+@media(min-width:900px){.aeo{grid-template-columns:1fr 1fr 1fr}}
+.aeo p{color:var(--mute);font-size:15px;margin-top:8px}
+.aeo .dark{background:var(--dark);color:#fff}
+.aeo .dark p{color:rgba(255,255,255,.72)}
+@media(max-width:600px){.bars .row{grid-template-columns:104px 1fr 48px;gap:8px;font-size:13px}}
+
+/* план */
+.q{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.q{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.q{grid-template-columns:repeat(4,1fr)}}
+.q .card{display:flex;flex-direction:column}
+.q .qn{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:26px}
+.q h3{margin-bottom:14px}
+.q ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.q li{padding-left:18px;position:relative}
+.q li:before{content:"";position:absolute;left:0;top:.66em;width:8px;height:2px;background:var(--or)}
+.q .itog{margin-top:auto;padding-top:18px;font-size:14px}
+.q .itog b{font-weight:500;color:var(--ink)}
+.skvoz{margin-top:12px;background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(22px,2.6vw,34px);display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.skvoz{grid-template-columns:1.1fr 1fr 1fr}}
+.skvoz p{color:rgba(255,255,255,.7);font-size:15px;margin-top:8px}
+.skvoz h3{color:#fff}
+.cikl{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.cikl{grid-template-columns:repeat(4,1fr)}}
+.cikl .card{position:relative}
+.cikl .st{width:34px;height:34px;border-radius:50%;background:var(--or-soft);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:500;margin-bottom:18px}
+.cikl p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кабинет */
+.kab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.kab{grid-template-columns:.85fr 1.15fr}}
+.kab .list{display:grid;gap:12px}
+.kab .list .card p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кейсы */
+.keys{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.keys{grid-template-columns:1fr 1fr}}
+.keys .nums{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;margin:20px 0 22px}
+.keys .nums small{display:block;margin-top:6px}
+
+/* входит */
+.vh{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.vh{grid-template-columns:1fr 1fr}}
+.vh ul{list-style:none;display:grid;gap:11px;margin-top:16px}
+.vh li{padding-left:30px;position:relative}
+.vh li:before{position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.vh .da li:before{content:"✓";background:var(--or-soft);color:var(--or)}
+.vh .net li:before{content:"+";background:var(--bg);color:var(--mute)}
+.vh .net li{color:var(--mute)}
+
+/* цена */
+.cena{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.cena{grid-template-columns:1fr 1fr}}
+.cena .big{background:var(--dark);color:#fff}
+.cena .big .num{font-size:clamp(46px,6vw,76px)}
+.cena .big p{color:rgba(255,255,255,.72);margin-top:14px}
+.cena .big .min{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.cena .big .min b{font-weight:400;font-size:28px;letter-spacing:-.03em}
+.cena table{min-width:0}
+.cena td:last-child,.cena th:last-child{text-align:right}
+.cena tr.sum td{font-weight:500;font-size:17px}
+
+/* призыв */
+.cta{margin-top:12px;background:var(--or);color:#fff;border-radius:var(--r);padding:clamp(26px,3vw,42px);display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:1000px){.cta{grid-template-columns:1.2fr 1fr;align-items:center}}
+.cta h2{color:#fff}
+.cta ol{list-style:none;counter-reset:s;display:grid;gap:10px}
+.cta li{counter-increment:s;padding-left:38px;position:relative;font-size:16px}
+.cta li:before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--or);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.cta .btns{margin-top:22px}
+footer{margin:12px auto 30px}
+footer .card{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:13px;color:var(--mute)}
+footer img{height:16px;width:auto}
+html[data-theme=light] footer .lw,html:not([data-theme=dark]) footer .lw{display:none}
+html[data-theme=dark] footer .ld{display:none}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;max-width:96vw;border-radius:8px}
+#lb button{position:absolute;top:12px;right:18px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:600px){.hero .wrap{padding-top:120px}.top .logo span{display:none}}
+
+/* знакомый автомастер */
+.top .logo img{height:34px}
+footer img{height:36px}
+.hero .bg img{object-position:50% 45%}
+.sp{display:grid;gap:0}
+.sp .row{display:grid;grid-template-columns:230px 1fr 96px;gap:18px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.sp .row:last-child{border-bottom:0}
+.sp .row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums;font-size:18px}
+.sp .track{height:14px}
+.sp .bar{height:100%;background:var(--or);border-radius:0 4px 4px 0;min-width:3px}
+.sp .who{grid-column:1/-1;font-size:13px;color:var(--mute);margin-top:-6px}
+.sp .hd{font-size:13px;color:var(--mute);padding-top:0}
+.sp .hd span:last-child{text-align:right}
+@media(max-width:700px){.sp .row{grid-template-columns:1fr auto;gap:8px 12px}.sp .track{grid-column:1/-1;grid-row:2;height:8px}.sp .hd span:nth-child(2){display:none}.sp .who{margin-top:0}}
+.nahod{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.nahod{grid-template-columns:repeat(3,1fr)}}
+.nahod .num{margin-bottom:18px}
+.nahod p{color:var(--mute);font-size:15px;margin-top:10px}
+.nahod .d{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.nahod .d b{font-weight:500;color:var(--or)}
+.ok{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-bottom:12px}
+@media(min-width:900px){.ok{grid-template-columns:repeat(4,1fr)}}
+.ok .card{padding:24px}.ok .num{font-size:clamp(26px,3vw,38px)}.ok small{display:block;margin-top:10px;font-size:14px}
+.qa{display:grid;gap:8px;margin-top:20px}
+.qa span{background:var(--bg);border-radius:10px 10px 10px 2px;padding:12px 16px;font-size:15px}
+.cel{margin-top:12px;background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(22px,2.6vw,34px)}
+.cel p{color:rgba(255,255,255,.72);margin-top:10px;max-width:900px}
+@media(max-width:420px){.wrap{padding:0 16px}}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="logo" href="#"><img src="img/logo.svg" alt="Знакомый автомастер"><span>× Deford · аудит сайта</span></a>
+  <nav class="nav"><a href="#glavnoe">Главное</a><a href="#spros">Спрос</a><a href="#audit">Аудит</a><a href="#ii">Нейросети</a><a href="#plan">План</a><a href="#start">Старт</a></nav>
+  <button class="tema" id="tema" aria-label="Сменить тему">◐</button>
+</div></header>
+
+<section class="hero">
+  <div class="bg"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Ремонтная зона «Знакомого автомастера» на Салова, 70"></picture></div>
+  <div class="wrap">
+    <div class="kick">Аудит сайта · Санкт-Петербург · декабрь 2026</div>
+    <h1>Ваши услуги в Петербурге ищут <b>больше 150&nbsp;000 раз в месяц</b></h1>
+    <p class="sub">Почти весь этот спрос сейчас проходит мимо сайта и достаётся картам, Авито и другим сервисам. Доработаем сайт так, чтобы из поиска шли заявки, а нейросети называли вас в ответах.</p>
+    <div class="btns"><a class="btn" href="#spros">Смотреть спрос ›</a><a class="btn ghost" href="#plan">Что сделаем</a></div>
+    <div class="golos"><div>Коротко голосом</div><audio controls preload="none" src="itog.mp3"></audio></div>
+    <div class="feat">
+      <div><i></i><b>Спрос есть</b><span>≈ 157 000 запросов в месяц по 19 вашим услугам</span></div>
+      <div><i></i><b>Основа есть</b><span>быстрый сайт, все страницы уже в Яндексе</span></div>
+      <div><i></i><b>Решение есть</b><span>доработка сайта, а не новый сайт с нуля</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="section" id="glavnoe"><div class="wrap">
+  <div class="head"><span class="tag">главное</span><h2>Вас находят те, кто уже знает. Остальные уходят к другим</h2></div>
+  <div class="ab">
+    <div class="card"><div class="k">Сейчас</div><h3>По названию вы первые</h3><ul>
+      <li>«Знакомый автомастер» – 1 место в Яндексе и Google</li>
+      <li>Но по названию вас ищут около 50 раз в месяц</li>
+      <li>Все 48 страниц сайта есть в Яндексе</li></ul></div>
+    <div class="card"><div class="k">Что проходит мимо</div><h3>Те, кто ищет услугу, а не вас</h3><ul>
+      <li>Проверили 31 запрос по вашим услугам и районам: в первой десятке Яндекса сайт по трём</li>
+      <li>Шиномонтаж, масло, развал-схождение, двигатель – вне первой десятки</li>
+      <li>Около 4 из 10 мест занимают карты, Авито и каталоги, остальное – сайты других сервисов</li></ul></div>
+    <div class="card"><div class="k">Что делаем</div><h3>Дорабатываем ваш сайт под спрос города</h3><ul>
+      <li>Открываем поиску то, что на сайте уже написано</li>
+      <li>Усиливаем страницы услуг: цены, город, ответы</li>
+      <li>Добавляем страницы там, где есть спрос, а страницы нет</li></ul></div>
+    <div class="card dark"><div class="k">К чему идём</div><h3>Сайт приводит клиентов каждый месяц</h3><ul>
+      <li>Заявки и звонки из Яндекса и Google на все четыре точки</li>
+      <li>«Знакомый автомастер» в ответах Алисы, ChatGPT и других нейросетей</li>
+      <li>Видно, какая услуга и какая точка получила заявку</li></ul></div>
+  </div>
+</div></section>
+
+<section class="section" id="spros"><div class="wrap">
+  <div class="head"><span class="tag">спрос Петербурга</span><h2>Столько раз в месяц ищут то, что вы уже делаете</h2>
+  <p class="lead">По самим запросам «услуга + спб» из этого списка сайта пока нет в первой десятке Яндекса. Под частью услуг показано, кого человек видит вместо вас.</p></div>
+  <div class="card sp"><div class="row hd"><span>Услуга</span><span></span><span>в месяц</span></div><div class="row"><span>Шиномонтаж</span><div class="track"><div class="bar" style="width:100.0%"></div></div><b>44&nbsp;200</b><div class="who">В первой десятке: Две атмосферы, Pit-Stop, Шинсервис</div></div><div class="row"><span>Замена масла</span><div class="track"><div class="bar" style="width:97.1%"></div></div><b>43&nbsp;000</b><div class="who">В первой десятке: Spot, Motul Команда, Euroauto</div></div><div class="row"><span>Замена ГРМ</span><div class="track"><div class="bar" style="width:40.2%"></div></div><b>17&nbsp;800</b></div><div class="row"><span>Автоэлектрик</span><div class="track"><div class="bar" style="width:26.5%"></div></div><b>11&nbsp;700</b></div><div class="row"><span>Ремонт двигателя</span><div class="track"><div class="bar" style="width:17.3%"></div></div><b>7&nbsp;700</b><div class="who">В первой десятке: АСП Пулково, Drive-Garage</div></div><div class="row"><span>Развал-схождение</span><div class="track"><div class="bar" style="width:16.6%"></div></div><b>7&nbsp;300</b><div class="who">В первой десятке: FIT AUTO, Биркин Сервис, Euroauto</div></div><div class="row"><span>Ремонт стартеров</span><div class="track"><div class="bar" style="width:7.7%"></div></div><b>3&nbsp;400</b></div><div class="row"><span>Ремонт глушителей</span><div class="track"><div class="bar" style="width:7.5%"></div></div><b>3&nbsp;300</b></div><div class="row"><span>Замена тормозных колодок</span><div class="track"><div class="bar" style="width:6.9%"></div></div><b>3&nbsp;100</b></div><div class="row"><span>Ремонт турбин</span><div class="track"><div class="bar" style="width:5.8%"></div></div><b>2&nbsp;600</b></div><div class="row"><span>Ремонт рулевых реек</span><div class="track"><div class="bar" style="width:5.8%"></div></div><b>2&nbsp;600</b></div><div class="row"><span>Ремонт ГАЗелей</span><div class="track"><div class="bar" style="width:5.3%"></div></div><b>2&nbsp;400</b><div class="who">В первой десятке: Кубавто, АКА Сервис, ГАЗ Speed Service</div></div><div class="row"><span>Хранение шин</span><div class="track"><div class="bar" style="width:4.6%"></div></div><b>2&nbsp;000</b></div><div class="row"><span>Установка сигнализации</span><div class="track"><div class="bar" style="width:4.6%"></div></div><b>2&nbsp;000</b></div></div>
+  <div class="vyvod">Ещё ≈&nbsp;62&nbsp;600 раз в месяц в городе ищут просто «автосервис». А около 27&nbsp;800 запросов по услугам прямо содержат «спб»: человек выбирает, куда поехать.</div>
+  <p class="note">Источник: Яндекс Вордстат, Санкт-Петербург, последние 30 дней, снято 25.12.2026. Числа округлены. В 157&nbsp;000 входят 19 услуг, на графике – 14 самых заметных. Запросы «своими руками», оборудование и названия других сетей вычтены, насколько это видно в Вордстате. Часть людей ищет совет, а не сервис, поэтому запрос не равен заявке.</p>
+</div></section>
+
+<section class="section" id="audit"><div class="wrap">
+  <div class="head"><span class="tag">аудит сайта</span><h2>Основа крепкая. Мешают три вещи, и все решаемы</h2></div>
+  <div class="ok">
+    <div class="card"><div class="num">100</div><small class="mute">из 100 – скорость главной на телефоне, Google PageSpeed</small></div>
+    <div class="card"><div class="num">48 из 48</div><small class="mute">страниц есть в Яндексе</small></div>
+    <div class="card"><div class="num">2 место</div><small class="mute">в Яндексе по «обслуживание автопарков спб»</small></div>
+    <div class="card"><div class="num">6 место</div><small class="mute">в Яндексе по «ремонт кпп газель спб»</small></div>
+  </div>
+  <div class="nahod">
+    <div class="card"><div class="num">198 ответов</div><h3>Уже написаны, но не видны поиску</h3>
+      <p>Меню услуг и ответы на вопросы раскрываются по нажатию. Робот не нажимает, поэтому не видит в тексте страницы ни ответов, ни ссылок меню на 17 услуг из 25. В Google пока 30 страниц из 48.</p>
+      <div class="d"><b>Решение:</b> показать роботам весь текст сразу. Для посетителя ничего не изменится.</div></div>
+    <div class="card"><div class="num">16 из 25</div><h3>Услуг без города в заголовке</h3>
+      <p>«Ремонт подвески – цена, запись» не говорит поиску, что это Петербург. Цен на странице обычно около семи, а у сервисов из первой десятки по шиномонтажу и маслу в АКПП – 30–55. Цена диагностики на разных страницах разная.</p>
+      <div class="d"><b>Решение:</b> город в заголовках, единые цены и таблицы по типу автомобиля.</div></div>
+    <div class="card"><div class="num">1 бренд</div><h3>А адресов в поиске несколько</h3>
+      <p>Рядом с новым сайтом в поиске живут сайт «ТрансАзияСервис» с 2019 года, отдельная страница для автопарков и визитка. Телефоны на них другие.</p>
+      <div class="d"><b>Решение:</b> перевести старые адреса на новый сайт, чтобы и клиенты, и накопленный вес приходили в одно место.</div></div>
+  </div>
+  <div class="duo">
+    <div class="card"><div class="shot" data-lb><img src="img/usluga.webp" alt="Страница замены масла на сайте"></div><p class="cap">Страница «Замена масла». Слева раскрыта одна группа услуг, остальные четыре робот не видит.</p></div>
+    <div class="card"><h3>Карты: два адреса ждут отзывов</h3>
+      <p class="mute" style="margin-top:8px">По «автосервис спб» карты стоят выше сайтов, поэтому карточки работают вместе с сайтом.</p>
+      <div class="domains">
+        <div><span>Бухарестская, 1Б</span><code>5,0 · 78 оценок</code></div>
+        <div><span>Салова, 70</span><code>4,9 · 80 оценок</code></div>
+        <div><span>Благодатная, 12</span><code>4,4 · 9 оценок</code></div>
+        <div><span>Выборгское шоссе, 369</span><code>4,1 · 3 оценки</code></div>
+      </div></div>
+  </div>
+  <p class="note">Позиции сняты 25.12.2026 для Санкт-Петербурга, оценки – Яндекс Карты в тот же день. Заявки и посещаемость не смотрели: для этого нужен доступ к Метрике.</p>
+</div></section>
+
+<section class="section" id="ii"><div class="wrap">
+  <div class="head"><span class="tag">AEO и GEO – видимость в нейросетях</span><h2>Сервис всё чаще спрашивают у нейросети. Она должна знать вас</h2>
+  <p class="lead">Алиса или ChatGPT называют в ответе несколько сервисов. Чтобы попасть в их число, сайту нужны понятные ответы, цены, адреса и одинаковые сведения о компании везде.</p></div>
+  <div class="split">
+    <div class="card"><h3>О чём спрашивают</h3>
+      <div class="qa"><span>Где в Петербурге поменять масло в АКПП и сколько это стоит?</span><span>Кто ремонтирует коробки на ГАЗелях?</span><span>Какой автосервис у Парнаса посоветуешь?</span><span>Где обслуживать автопарк по договору с НДС?</span></div>
+      <p class="note">Примеры вопросов, на которые у вас уже есть что ответить.</p></div>
+    <div class="photo"><img src="img/priemka.webp" alt="Приёмка сервиса на Бухарестской, 1Б"></div>
+  </div>
+  <div class="aeo" style="margin-top:12px;margin-bottom:0">
+    <div class="card"><h3>AEO – быть в ответе</h3><p>Открываем 198 ваших ответов, ставим короткий ответ, цену и адрес в начало страницы.</p></div>
+    <div class="card"><h3>GEO – быть в рекомендации</h3><p>Приводим к одному виду название, адреса и телефоны на сайте, картах и в справочниках: нейросети сверяют источники.</p></div>
+    <div class="card dark"><h3>Замер на старте</h3><p>Проверим, кого нейросети называют в Петербурге сейчас и есть ли среди них вы. Дальше сравниваем с этой точкой.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="plan"><div class="wrap">
+  <div class="head"><span class="tag">план работ</span><h2>Сначала доработка сайта, потом рост каждый месяц</h2></div>
+  <div class="q">
+    <div class="card"><div class="qn">Шаг 1</div><h3>Открыть готовое</h3><ul><li>Меню и ответы видны роботам</li><li>Город в заголовках услуг</li><li>Единые цены на диагностику</li><li>Кабинеты Яндекса и Google, учёт заявок</li></ul><div class="itog"><b>Итог:</b> поиск видит весь сайт</div></div>
+    <div class="card"><div class="qn">Шаг 2</div><h3>Усилить услуги</h3><ul><li>Таблицы цен: шиномонтаж, масло, АКПП, развал, двигатель</li><li>Фото работ и мастеров с ваших точек</li><li>Старые сайты ведут на новый</li></ul><div class="itog"><b>Итог:</b> страницы на уровне первой десятки</div></div>
+    <div class="card"><div class="qn">Шаг 3</div><h3>Закрыть спрос</h3><ul><li>Отдельная страница замены ГРМ</li><li>Страницы марок, которые вы хорошо знаете</li><li>Ремонт АКПП, сцепление, кузов – если вы это делаете</li></ul><div class="itog"><b>Итог:</b> под каждую услугу своя страница</div></div>
+    <div class="card"><div class="qn">Каждый месяц</div><h3>Растить</h3><ul><li>Новые страницы и статьи по спросу</li><li>Доработка вышедших по цифрам</li><li>Карточки на картах и отзывы</li><li>Замер в нейросетях</li></ul><div class="itog"><b>Итог:</b> отчёт – заявки, места, что дальше</div></div>
+  </div>
+  <div class="cel"><h3>Чего ждать по срокам</h3><p>Домену меньше полугода, поэтому поиск набирает доверие постепенно. Первый признак – в Google появляются недостающие страницы. Затем растут узкие услуги, где вы уже близко: ГАЗели, автопарки, вибростенд, проточка дисков. Самые массовые запросы, вроде шиномонтажа, берутся последними.</p></div>
+</div></section>
+
+<section class="section" id="start"><div class="wrap">
+  <div class="cta" style="margin-top:0">
+    <div><h2>Решим, с какой услуги начать</h2><div class="btns"><a class="btn white" href="https://t.me/Artem1Galimov">Написать в Telegram ›</a></div></div>
+    <ol><li>Какие услуги и точки хотите загрузить в первую очередь</li><li>Доступы: Метрика, Вебмастер, сайт</li><li>Какие старые сайты ваши и что с ними делать</li><li>Старт с шага 1</li></ol>
+  </div>
+</div></section>
+</main>
+
+<footer class="wrap"><div class="card"><span><img class="ld" src="img/logo-dark.svg" alt="Знакомый автомастер"><img class="lw" src="img/logo.svg" alt="Знакомый автомастер"></span><span>Аудит подготовила студия Deford · Артём Галимов · декабрь 2026</span></div></footer>
+
+<div id="lb"><button aria-label="Закрыть">×</button><img alt=""></div>
+<script>
+(function(){
+  var b=document.getElementById('tema');
+  b.onclick=function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('tema',t)}catch(e){}};
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('[data-lb] img').forEach(function(i){i.onclick=function(){li.src=i.src;lb.style.display='flex'}});
+  lb.onclick=function(e){if(e.target!==li)lb.style.display='none'};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.style.display='none'});
+})();
+</script>
+</body>
+</html>
