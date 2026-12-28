@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Система для автосервиса: путь клиента от сообщения до оплаты</title>
+<meta name="description" content="Обращения, звонки, запись на пост, заказ-наряды, страница мастера и цифры по каналам – в одной системе. Ролик и путь одного заказа по шагам.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<script data-tema-v1>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script>
+<style data-tema-v1>
+:root{
+  --bg:#eef1ef;--card:#fff;--ink:#14201d;--mute:#5a6663;--line:rgba(20,32,29,.12);
+  --ac:#005653;--ac-ink:#fff;--ac-soft:#e2f0ed;--ac-text:#005653;--warn:#fff4e2;
+  --r:18px;--w:1240px;
+}
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#0d1413;--card:#162120;--ink:#eef3f1;--mute:#a3b0ad;--line:rgba(255,255,255,.12);
+  --ac:#5fd0bb;--ac-ink:#06211d;--ac-soft:#17302c;--ac-text:#7fd9c6;--warn:#33291a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 'Inter',-apple-system,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 40px}}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,4.2vw,52px)}
+h2{font-size:clamp(28px,3.4vw,42px);max-width:900px}
+h3{font-size:clamp(20px,1.8vw,24px);letter-spacing:-.015em;line-height:1.2}
+.tag{display:inline-block;padding:7px 14px;border-radius:30px;background:var(--ac-soft);color:var(--ac-text);font-size:14px;font-weight:600;letter-spacing:.02em}
+.lead{color:var(--mute);font-size:clamp(17px,1.5vw,20px);max-width:760px;margin-top:16px}
+.section{padding-top:clamp(64px,8vw,104px)}
+.head{margin-bottom:30px}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,30px);border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ac);color:var(--ac-ink);border:0;border-radius:12px;padding:17px 26px;font:600 16px/1.1 'Inter',sans-serif;text-decoration:none;cursor:pointer;min-height:54px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.mute{color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+
+/* первый экран */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .grid{display:grid;gap:32px;align-items:center}
+@media(min-width:1000px){.hero .grid{grid-template-columns:1fr 1.08fr;gap:48px}}
+.hero h1{margin-top:18px}
+.hero ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px}
+.hero li{padding-left:30px;position:relative}
+.hero li:before{content:"";position:absolute;left:2px;top:.42em;width:16px;height:9px;border-left:3px solid var(--ac);border-bottom:3px solid var(--ac);transform:rotate(-45deg)}
+.video{border-radius:var(--r);overflow:hidden;background:#07110f;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.video video{width:100%;aspect-ratio:16/9;background:#07110f}
+.podvideo{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:10px}
+.golos{margin-top:26px;display:grid;gap:8px;max-width:520px}
+.golos b{font-size:15px}
+audio{width:100%}
+
+/* потери */
+.g4{display:grid;gap:14px}
+@media(min-width:700px){.g4{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.g4{grid-template-columns:repeat(4,1fr)}}
+.g4 .card p{color:var(--mute);margin-top:10px;font-size:16px}
+.g4 .card .n{font-size:14px;font-weight:600;color:var(--ac-text)}
+
+/* шаги */
+.shag{display:grid;gap:18px;padding:clamp(18px,2.4vw,30px);background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:16px}
+@media(min-width:960px){.shag{grid-template-columns:330px 1fr;gap:36px;align-items:start}}
+.shag .num{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ac-text)}
+.shag .num b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--ac-ink);font-size:16px}
+.shag h3{margin-top:14px}
+.shag p{color:var(--mute);margin-top:10px;font-size:16px}
+.shag .kto{margin-top:14px;font-size:14px;color:var(--mute)}
+.kadry{display:grid;gap:12px;align-items:start}
+@media(min-width:700px){.kadry.dva{grid-template-columns:1fr 1fr}.kadry.dva .shir{grid-column:1/-1}}
+.kadr{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in;padding:0;width:100%}
+.kadr img{width:100%;height:auto}
+.kadr.vys{max-height:560px}
+.kadr.vys img{object-fit:cover;object-position:top;height:100%;max-height:560px}
+.pk{font-size:13px;color:var(--mute);margin-top:6px}
+.telefony{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:699px){.telefony{grid-template-columns:repeat(3,64%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .telefony>*{scroll-snap-align:start}}
+.telefony .kadr{border-radius:18px}
+.s-tel{display:grid;gap:12px}
+@media(min-width:700px){.s-tel{grid-template-columns:1fr 210px;align-items:start}}
+
+/* цифры */
+.tabl{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.tabl th,.tabl td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}
+.tabl th{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:.03em;text-transform:uppercase}
+.tabl tr:last-child td{border-bottom:0}
+.tabl td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:759px){
+  .tabl thead{display:none}.tabl,.tabl tbody,.tabl tr,.tabl td{display:block;width:100%}
+  .tabl tr{border-bottom:1px solid var(--line);padding:12px 0}.tabl tr:last-child{border-bottom:0}
+  .tabl td{border:0;padding:3px 16px}.tabl td:first-child{white-space:normal}
+  .tabl td:nth-child(2){color:var(--mute)}.tabl td:nth-child(3):before{content:"Что делать: ";color:var(--mute)}
+}
+
+/* состав */
+.g3{display:grid;gap:14px}
+@media(min-width:760px){.g3{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.g3{grid-template-columns:repeat(3,1fr)}}
+.g3 .card p{color:var(--mute);margin-top:8px;font-size:16px}
+.dva{display:grid;gap:14px}
+@media(min-width:860px){.dva2{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+.spis{list-style:none;display:grid;gap:12px;margin-top:14px}
+.spis li{padding-left:26px;position:relative;color:var(--mute);font-size:16px}
+.spis li b{color:var(--ink);font-weight:600}
+.spis li:before{content:"";position:absolute;left:4px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.dalshe{background:var(--warn)}
+
+/* последний экран */
+.final{margin-top:clamp(64px,8vw,104px);background:#07211d;color:#fff;border-radius:calc(var(--r) + 6px);padding:clamp(28px,5vw,64px)}
+.final h2{color:#fff}
+.final p{color:rgba(255,255,255,.76);max-width:680px;margin-top:14px;font-size:18px}
+.final ol{margin:22px 0 28px 22px;display:grid;gap:8px;color:rgba(255,255,255,.9)}
+.final .btn{background:#7fd9c6;color:#06211d}
+.final .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+footer{padding:36px 0 110px;color:var(--mute);font-size:14px}
+@media(min-width:760px){footer{padding-bottom:48px}}
+
+/* липкая кнопка на телефоне */
+.lip{position:fixed;left:12px;right:70px;bottom:12px;z-index:60;display:none}
+.lip .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+@media(max-width:759px){.lip.vid{display:block}}
+
+/* попап снимка */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(5,12,11,.92);display:none;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb .pole{max-width:100%;max-height:100%;overflow:auto;border-radius:10px;-webkit-overflow-scrolling:touch}
+#lb img{max-width:100%;max-height:calc(100vh - 32px);background:#fff;display:block}
+#lb.krup img{max-width:none;max-height:none;width:900px}
+#lb .podsk{position:absolute;left:0;right:0;bottom:10px;text-align:center;color:#fff;font-size:13px;opacity:.8;display:none;pointer-events:none}
+#lb.krup .podsk{display:block}
+#lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#111;font-size:26px;line-height:1;cursor:pointer}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:61;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] .kadr img{filter:brightness(.94)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">Система для автосервиса</span>
+      <h1>Клиент написал&nbsp;– и вы видите каждый его шаг до оплаты</h1>
+      <p class="lead">Кто ответил и через сколько минут, записали ли, приехал ли, сколько заплатил и с какого канала пришёл. Без вопроса «а что с тем клиентом?»</p>
+      <ul>
+        <li>Переписка, звонки и запись на пост&nbsp;– в одном окне менеджера</li>
+        <li>Мастер видит свои машины с телефона и отмечает готовность</li>
+        <li>Выручка, зарплата мастеров и обращения по каналам&nbsp;– в отчётах без ручного счёта</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="https://t.me/Artem1Galimov" target="_blank" rel="noopener">Показать на моём сервисе</a>
+        <a class="btn ghost" href="#put">Путь заказа по шагам</a>
+      </div>
+      <div class="golos">
+        <b>Послушать коротко, 1 минута</b>
+        <audio controls preload="none" src="itog.mp3"></audio>
+      </div>
+    </div>
+    <div id="rolik">
+      <div class="video">
+        <video controls preload="none" playsinline poster="img/rolik-oblozhka.webp">
+          <source src="put-klienta.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="podvideo"><span>Ролик: один заказ на всех экранах, 1,5 минуты</span><span>Заказ пробный, данные выдуманы</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <h2>Клиент теряется между людьми. Система показывает, где именно</h2>
+      <p class="lead">Реклама привела человека, а дальше он зависит от того, кто взял трубку и кто что запомнил. Четыре места, где это видно на экране.</p>
+    </div>
+    <div class="g4">
+      <div class="card"><div class="n">Написал и ждёт</div><h3>Счётчик ожидания у каждого обращения</h3><p>Видно, сколько минут клиент без ответа и кто из менеджеров ведёт разговор.</p></div>
+      <div class="card"><div class="n">Позвонил и не дозвонился</div><h3>Пропущенные без перезвона&nbsp;– отдельной цифрой</h3><p>Звонок, по которому никто не перезвонил, не теряется в телефоне менеджера.</p></div>
+      <div class="card"><div class="n">Узнал цену и пропал</div><h3>Сделка стоит на этапе, пока её не сдвинут</h3><p>Видно, кому назвали цену и что обещали. Сделка без следующего шага подсвечена.</p></div>
+      <div class="card"><div class="n">Машина готова, клиент не знает</div><h3>Мастер отметил&nbsp;– приёмщик увидел</h3><p>Отметка «Готова» со временем появляется в расписании сразу после нажатия.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="put">
+  <div class="wrap">
+    <div class="head">
+      <h2>Один заказ: от сообщения во ВКонтакте до акта</h2>
+      <p class="lead">Девять шагов и четыре человека: менеджер, приёмщик, мастер, руководитель. Снимки сделаны с экранов системы на пробном заказе&nbsp;– имена, телефоны и суммы выдуманы. Снимок открывается по нажатию.</p>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>1</b>Клиент</div><h3>Клиент написал</h3><p>Сообщения из соцсетей и мессенджеров и заявки с сайта приходят в одно окно. У нового обращения&nbsp;– счётчик ожидания.</p></div>
+      <div class="kadry"><button class="kadr" type="button"><img src="img/s1-obrashcheniya.webp" width="1600" height="978" alt="Список обращений: новое сообщение сверху со счётчиком ожидания" loading="lazy"></button></div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>2</b>Менеджер</div><h3>Менеджер ответил и собрал данные</h3><p>Ответ уходит клиенту туда, где он писал. Машина, услуга и цена сохраняются в карточке сделки. С телефона&nbsp;– то же самое.</p></div>
+      <div class="s-tel">
+        <button class="kadr" type="button"><img src="img/s2-perepiska.webp" width="1600" height="1000" alt="Переписка с клиентом и карточка сделки: машина, услуга, цена" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s2-telefon.webp" width="780" height="1688" alt="Та же переписка на телефоне менеджера" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>3</b>Менеджер</div><h3>Звонки&nbsp;– в том же окне</h3><p>Журнал звонков с рабочих телефонов менеджеров: принятые, исходящие, пропущенные. Те, по кому не перезвонили, выделены красным.</p></div>
+      <div class="kadry"><button class="kadr" type="button"><img src="img/s3-zvonki.webp" width="1600" height="863" alt="Журнал звонков: пропущенные и «не перезвонили»" loading="lazy"></button></div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>4</b>Менеджер</div><h3>Запись на пост&nbsp;– прямо из переписки</h3><p>Кнопка «Записать в сервис» показывает свободное время постов. Менеджер выбирает день и время&nbsp;– клиент в расписании, сделка сама переходит на этап «Записан».</p></div>
+      <div class="kadry">
+        <button class="kadr" type="button"><img src="img/s4-okno-zapisi.webp" width="1600" height="1173" alt="Окно записи: посты и свободное время" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s4-zapisan.webp" width="1600" height="838" alt="В переписке отметка о записи, сделка на этапе «Записан»" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>5</b>Приёмщик</div><h3>Приёмщик принял машину</h3><p>Запись видна в расписании по постам. Из неё открывается заказ-наряд: работы с исполнителем и запчасти со склада.</p></div>
+      <div class="kadry">
+        <button class="kadr" type="button"><img src="img/s5-raspisanie.webp" width="1600" height="1078" alt="Расписание по постам на день" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s5-zakaz-naryad.webp" width="1600" height="980" alt="Заказ-наряд: работы и исполнитель" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>6</b>Мастер</div><h3>Мастер видит свои машины с телефона</h3><p>Время, машина, что делать и что ставить. Телефона клиента и сумм на его странице нет. Закончил&nbsp;– нажал «Машина готова».</p></div>
+      <div class="telefony">
+        <button class="kadr" type="button"><img src="img/s6-master-1.webp" width="780" height="1688" alt="Страница мастера: машина в работе" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s6-master-2.webp" width="780" height="1688" alt="Подтверждение: всё сделано?" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s6-master-3.webp" width="780" height="1688" alt="Машина отмечена готовой" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>7</b>Приёмщик</div><h3>Приёмщик сразу знает, что машина готова</h3><p>В расписании на записи появляется зелёная отметка со временем. Можно звать клиента.</p></div>
+      <div class="kadry"><button class="kadr" type="button"><img src="img/s7-gotova.webp" width="1600" height="791" alt="Расписание: отметка «Готова в 17:12» на записи" loading="lazy"></button></div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>8</b>Приёмщик</div><h3>Оплата, закрытие заказа и акт</h3><p>Приёмщик принимает оплату и закрывает заказ, акт печатается из заказ-наряда. Выработка и зарплата мастеров считаются из закрытых заказов.</p></div>
+      <div class="kadry dva">
+        <button class="kadr shir" type="button"><img src="img/s8-oplata.webp" width="1600" height="849" alt="Заказ-наряд закрыт и оплачен" loading="lazy"></button>
+        <button class="kadr vys" type="button"><img src="img/s8-akt.webp" width="1600" height="1491" alt="Акт выполненных работ" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s8-zarplata.webp" width="1600" height="784" alt="Расчёт зарплаты по закрытым заказам" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="shag">
+      <div><div class="num"><b>9</b>Руководитель</div><h3>Руководитель видит цифры по каналам</h3><p>Сколько обращений пришло с каждого канала, сколько из них записались и сколько денег принесли. Воронка показывает, на каком шаге клиенты ждут дольше всего.</p></div>
+      <div class="kadry dva">
+        <button class="kadr shir" type="button"><img src="img/s9-kanaly.webp" width="1600" height="1095" alt="Сводка: обращения, записи, оплаты и деньги по источникам" loading="lazy"></button>
+        <button class="kadr shir" type="button"><img src="img/s9-sdelki.webp" width="1600" height="732" alt="Сделки по этапам от нового обращения до оплаты" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s9-voronka.webp" width="1560" height="680" alt="Воронка и время между шагами" loading="lazy"></button>
+        <button class="kadr" type="button"><img src="img/s9-vyruchka.webp" width="1600" height="588" alt="Выручка по рекламным каналам" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <h2>Восемь цифр, на которые руководитель влияет каждый день</h2>
+      <p class="lead">Каждая показывает конкретный шаг: где клиент ждёт, где уходит и что приносит деньги.</p>
+    </div>
+    <table class="tabl">
+      <thead><tr><th>Цифра</th><th>Что показывает</th><th>Что с этим делать</th></tr></thead>
+      <tbody>
+        <tr><td>Первый ответ</td><td>Через сколько минут клиенту ответили</td><td>График менеджеров, готовые ответы</td></tr>
+        <tr><td>Ждут больше 5 минут</td><td>Кто прямо сейчас без ответа</td><td>Ответить, пока клиент не написал другим</td></tr>
+        <tr><td>Не перезвонили</td><td>Пропущенные звонки без обратного звонка</td><td>Перезвон в тот же день</td></tr>
+        <tr><td>В запись по каналам</td><td>Какая доля обращений с канала дошла до записи</td><td>Где усиливать рекламу, а где менять разговор</td></tr>
+        <tr><td>Причины отказа</td><td>Почему клиент не записался</td><td>Цена, предложение, окна записи</td></tr>
+        <tr><td>Загрузка постов</td><td>Сколько времени поста занято за день</td><td>Запись на свободные окна</td></tr>
+        <tr><td>Выработка мастеров</td><td>Сколько работ и на какую сумму сделал каждый</td><td>Схема оплаты, распределение машин</td></tr>
+        <tr><td>Выручка по каналам</td><td>Сколько денег принёс каждый канал</td><td>Бюджет рекламы</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head"><h2>Что входит в систему</h2></div>
+    <div class="g3">
+      <div class="card"><h3>Окно обращений и сделки</h3><p>Переписка из разных каналов, карточка клиента, этапы от нового обращения до оплаты, следующий шаг по каждой сделке.</p></div>
+      <div class="card"><h3>Звонки</h3><p>Журнал звонков с рабочих телефонов менеджеров и счётчик пропущенных, по которым не перезвонили.</p></div>
+      <div class="card"><h3>Запись и расписание постов</h3><p>Сетка по постам на день и неделю, запись из переписки и вручную, загрузка каждого поста.</p></div>
+      <div class="card"><h3>Заказ-наряды, склад и касса</h3><p>Работы с исполнителем, запчасти со склада, оплата, печать заказ-наряда и акта.</p></div>
+      <div class="card"><h3>Страница мастера</h3><p>Свои машины на телефоне, кнопка «Машина готова». Без телефонов клиентов и без цен.</p></div>
+      <div class="card"><h3>Зарплата и отчёты</h3><p>Выработка и зарплата по закрытым заказам, выручка по каналам, сводка и воронка для руководителя.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head"><h2>Что работает сейчас и что подключаем следующим этапом</h2></div>
+    <div class="dva2">
+      <div class="card">
+        <h3>Работает сейчас</h3>
+        <ul class="spis">
+          <li><b>Весь путь из ролика.</b> Обращение, переписка, звонки, запись на пост, заказ-наряд, страница мастера, оплата, акт.</li>
+          <li><b>Цифры по обращениям и записям.</b> По каналам и менеджерам считаются сами.</li>
+          <li><b>Деньги по заказам.</b> Выручка, выработка мастеров и зарплата&nbsp;– из закрытых заказ-нарядов.</li>
+        </ul>
+      </div>
+      <div class="card dalshe">
+        <h3>Следующим этапом</h3>
+        <ul class="spis">
+          <li><b>Канал и оплата переходят между экранами сами.</b> Сейчас канал в заказ-наряде выбирает приёмщик, а сумму оплаты в сделке отмечает менеджер.</li>
+          <li><b>Расходы на рекламу рядом с выручкой.</b> Сколько стоит обращение и клиент с каждого канала.</li>
+          <li><b>Переходы с сайта и карт.</b> В одной таблице с обращениями и продажами.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="final" id="pokaz">
+    <h2>Покажем систему на вашем сервисе</h2>
+    <p>Созвон или встреча. Пройдём путь вашего клиента и посмотрим, где он теряется. Бесплатно.</p>
+    <ol>
+      <li>Откуда к вам приходят обращения и кто на них отвечает</li>
+      <li>Как устроены запись и работа постов</li>
+      <li>Какие цифры вам нужны каждый день и откуда их взять</li>
+    </ol>
+    <div class="btns">
+      <a class="btn" href="https://t.me/Artem1Galimov" target="_blank" rel="noopener">Написать в Telegram</a>
+      <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c" target="_blank" rel="noopener">Написать в Max</a>
+    </div>
+  </section>
+</div>
+
+<footer><div class="wrap">Студия Дефорд · Артём Галимов · Снимки и ролик сделаны на пробном заказе</div></footer>
+
+<div class="lip" id="lip"><a class="btn" href="https://t.me/Artem1Galimov" target="_blank" rel="noopener">Показать на моём сервисе</a></div>
+<div id="lb" role="dialog" aria-label="Снимок экрана"><button type="button" aria-label="Закрыть">×</button><div class="pole"><img alt=""></div><div class="podsk">Двигайте снимок пальцем</div></div>
+
+<script data-tema-v1>
+(function(){
+  var b=document.createElement('button');b.id='tema-btn';b.type='button';
+  function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+  b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+  upd();document.body.appendChild(b);
+
+  var lb=document.getElementById('lb'),im=lb.querySelector('img');
+  function zakr(){lb.classList.remove('on','krup');im.removeAttribute('src')}
+  document.querySelectorAll('.kadr').forEach(function(k){k.addEventListener('click',function(){var i=k.querySelector('img');im.src=i.currentSrc||i.src;im.alt=i.alt;lb.classList.toggle('krup',window.innerWidth<760&&i.naturalWidth>1000);lb.classList.add('on')})});
+  lb.addEventListener('click',function(e){if(!lb.classList.contains('krup')||e.target===lb||e.target.tagName==='BUTTON')zakr()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zakr()});
+
+  var lip=document.getElementById('lip'),fin=document.getElementById('pokaz');
+  function vid(){var y=window.scrollY||0,r=fin.getBoundingClientRect();lip.classList.toggle('vid',y>500&&r.top>window.innerHeight)}
+  window.addEventListener('scroll',vid,{passive:true});vid();
+})();
+</script>
+</body>
+</html>
